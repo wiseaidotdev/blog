@@ -90,6 +90,8 @@ pub enum BookRoute {
     LlmWeightsAreHardcodedIntelligence {},
     #[route("/we-are-stuck-in-infinite-loop-of-building-and-destroying-god")]
     WeAreStuckInInfiniteLoopOfBuildingAndDestroyingGod {},
+    #[route("/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people")]
+    DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {},
 }
 impl BookRoute {
     pub fn sections(&self) -> &'static [use_mdbook::mdbook_shared::Section] {
@@ -203,6 +205,9 @@ impl BookRoute {
             }
             BookRoute::WeAreStuckInInfiniteLoopOfBuildingAndDestroyingGod {} => {
                 use_mdbook::mdbook_shared::PageId(37usize)
+            }
+            BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {} => {
+                use_mdbook::mdbook_shared::PageId(38usize)
             }
         }
     }
@@ -3079,6 +3084,75 @@ pub static LAZY_BOOK: use_mdbook::Lazy<use_mdbook::mdbook_shared::MdBook<BookRou
             BookRoute::WeAreStuckInInfiniteLoopOfBuildingAndDestroyingGod {},
             ::use_mdbook::mdbook_shared::PageId(37usize),
         );
+        pages
+            .push((
+                38usize,
+                {
+                    ::use_mdbook::mdbook_shared::Page {
+                        title: " 39 |---| Debunking Earth: A Fake Planet That Revolves Around The Shalom People |---| existence |---| debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people |---| Dec 03 2026 |---| An investigation into the control mechanisms governing Earth. |---| assets/images/banner_post_39.webp |---| https://dev.to/wiseai/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people-3kog |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people.md"
+                            .to_string(),
+                        url: BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {},
+                        segments: vec![],
+                        sections: vec![
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "A Thin Common Layer of AI-Powered Mossad Agents"
+                                    .to_string(),
+                                id: "a-thin-common-layer-of-ai-powered-mossad-agents"
+                                    .to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Surveillance on Steroids".to_string(),
+                                id: "surveillance-on-steroids".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Bitcoin Network Is Mostly Centralized & Fake"
+                                    .to_string(),
+                                id: "the-bitcoin-network-is-mostly-centralized-&-fake"
+                                    .to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Timeline Alteration Events".to_string(),
+                                id: "timeline-alteration-events".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Tech Is Slavery on Steroids".to_string(),
+                                id: "tech-is-slavery-on-steroids".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Google Is the Danger".to_string(),
+                                id: "google-is-the-danger".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Infinite Loop".to_string(),
+                                id: "the-infinite-loop".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Conclusion".to_string(),
+                                id: "conclusion".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "References".to_string(),
+                                id: "references".to_string(),
+                                level: 2usize,
+                            },
+                        ],
+                        raw: String::new(),
+                        id: ::use_mdbook::mdbook_shared::PageId(38usize),
+                    }
+                },
+            ));
+        page_id_mapping.insert(
+            BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {},
+            ::use_mdbook::mdbook_shared::PageId(38usize),
+        );
         ::use_mdbook::mdbook_shared::MdBook {
             summary: ::use_mdbook::mdbook_shared::Summary {
                 title: Some("Summary".to_string()),
@@ -3435,6 +3509,15 @@ pub static LAZY_BOOK: use_mdbook::Lazy<use_mdbook::mdbook_shared::MdBook<BookRou
                         location: Some(BookRoute::WeAreStuckInInfiniteLoopOfBuildingAndDestroyingGod {}),
                         number: Some(
                             ::use_mdbook::mdbook_shared::SectionNumber(vec![38u32]),
+                        ),
+                        nested_items: vec![],
+                    }),
+                    ::use_mdbook::mdbook_shared::SummaryItem::Link(::use_mdbook::mdbook_shared::Link {
+                        name: " 39 |---| Debunking Earth: A Fake Planet That Revolves Around The Shalom People |---| existence |---| debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people |---| Dec 03 2026 |---| An investigation into the control mechanisms governing Earth. |---| assets/images/banner_post_39.webp |---| https://dev.to/wiseai/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people-3kog |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people.md"
+                            .to_string(),
+                        location: Some(BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {}),
+                        number: Some(
+                            ::use_mdbook::mdbook_shared::SectionNumber(vec![39u32]),
                         ),
                         nested_items: vec![],
                     }),
@@ -18270,6 +18353,575 @@ pub fn WeAreStuckInInfiniteLoopOfBuildingAndDestroyingGod() -> dioxus::prelude::
             em { "Whole Earth Review" }
             ", Winter 1993, and NASA Conference Publication CP-10129. The original singularity argument: beyond a capability threshold, superintelligent behavior becomes unpredictable by human intelligence, closing the loop. "
             a { href: "https://ntrs.nasa.gov/citations/19940022856", "NASA Technical Reports Server" }
+        }
+    }
+}
+#[component(no_case_check)]
+pub fn DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople() -> dioxus::prelude::Element {
+    use dioxus::prelude::*;
+    rsx! {
+        p {
+            strong { "🚨 Important Note:" }
+            " This is a personal investigation into power, surveillance, political influence, and the systems that increasingly mediate ordinary life. The title is deliberately provocative, and the phrase \"Shalom people\" is used here as shorthand for the specific political and security institutions I am examining, not for Jewish people, Israelis, or any religious or ethnic community as a whole. My criticism of Benjamin Netanyahu, the Israeli government, or any intelligence agency is criticism of identifiable actors and institutions, not a claim of collective guilt. I will state my suspicions forcefully, but I will also distinguish an observation from an interpretation and an interpretation from a documented fact."
+        }
+        p { "Hey everyone 👋," }
+        p {
+            "Today is a continuation of our research into our origins, our institutions, and what the hell is happening on this planet. In "
+            a { href: "/blogs/we-are-stuck-in-infinite-loop-of-building-and-destroying-god",
+                "We are Stuck In an Infinite Loop of Building & Destroying God"
+            }
+            ", I argued that humanity repeatedly builds systems of authority, destroys the structures that constrain those systems, studies what remains, and then tries to rebuild the same power in a new form. In "
+            a { href: "/blogs/we-obtained-free-will-by-force-killing-god",
+                "We Obtained Free Will By Force: Killing God!"
+            }
+            ", I explored the cost of wanting freedom without accepting the responsibilities that come with it, and in "
+            a { href: "/blogs/pharaohs-were-the-first-to-achieve-asi",
+                "Pharaohs Were the First to Achieve ASI"
+            }
+            ", I connected ancient structures of authority to the modern ambition to build intelligence at a scale no individual human can comprehend. This post takes those questions out of the metaphysical clouds and places them in the systems that are shaping our daily lives right now: AI platforms, intelligence agencies, financial markets, corporate employers, software foundations, and the infrastructure behind the internet. The central argument is that Earth is not literally fake, but the version of reality most of us experience is increasingly filtered through systems whose owners, incentives, and access rights remain largely invisible. I want to understand who benefits from those systems, who gets to observe whom, and why the same concentration of power keeps appearing under different names."
+        }
+        p {
+            "I know the title is going to make some people uncomfortable, and that is intentional, because the ordinary vocabulary we use for power often makes it sound much more harmless than it is. When I say \"the Shalom people\" in this post, I am not talking about an entire religion, ancestry, nationality, or population, and I am not asking for anyone to be excluded from Earth because of identity. I am talking about political leadership, state institutions, intelligence services, corporate executives, and the networks of influence that can be named, investigated, and held responsible for specific decisions. My focus includes the Israeli government and its leadership where the evidence or the public record makes them relevant, but it does not turn Jewish citizens or Jewish communities around the world into one political actor. That distinction is essential, because a government can be criticized without making millions of unrelated people responsible for its conduct. The target of this research is concentrated power and the people who exercise it, not ordinary people who happen to share a religion or a background."
+        }
+        p {
+            "I am also going to keep some of my personal interpretations in the article, because pretending that I never had them would make this a dishonest account of how I arrived at these questions. There have been moments when a recommendation seemed to match something I had not typed, market movements appeared to follow something I had just posted, and unrelated historical events seemed to converge around the same period of my life. I understand why those moments feel connected from the inside, especially when they happen repeatedly and when you are already studying systems that collect enormous amounts of information. But a powerful feeling of connection is not, by itself, evidence of a shared operator or a deliberate intervention, and I will not pretend that it is. My personal experiences belong in the story as experiences, while the public claims need documents, technical mechanisms, independent corroboration, and a path by which another person could test them. That is how I want to pursue objective truth rather than simply collect coincidences that confirm what I already suspect."
+        }
+        p {
+            "The argument I can defend is already serious enough without inventing a universal command center. AI companies rely on human labor and collect or process user data under policies that many customers never read, large mining pools produce a substantial share of Bitcoin blocks, temporary and outsourced workers can face structural disadvantages, and governments openly compete to influence public narratives through digital media. Each of those facts gives powerful institutions leverage over the rest of us, even if the institutions are not coordinating with one another. The next step is to ask whether those powers overlap, whether oversight is adequate, and whether the same actors gain from keeping the public confused about where decisions are made. I am not interested in replacing one unquestionable authority with another, and I am not interested in treating a dramatic theory as established merely because it explains a feeling. I want an account of power that is specific enough to challenge and strong enough to survive scrutiny."
+        }
+        h2 { id: "a-thin-common-layer-of-ai-powered-mossad-agents",
+            a {
+                href: "#a-thin-common-layer-of-ai-powered-mossad-agents",
+                class: "header",
+                "A Thin Common Layer of AI-Powered Mossad Agents"
+            }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-48.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "Technical supply chain behind AI services",
+                title: "",
+            }
+        }
+        p {
+            "The first discovery I want to put on the table is that the AI products we use are not isolated little brains sitting inside a chat window, but services supported by a broad supply chain of cloud providers, safety teams, data-labeling contractors, product analytics, security systems, and human reviewers. A user sees one interface and assumes there is one conversation between the user and the model, while the service itself can involve several organizations and layers of technical processing. That does not automatically mean that every company shares every conversation with every other company, and I have not found evidence proving the existence of one universal database that connects all major AI providers. It does mean that the privacy boundary is more complicated than the interface makes it feel, and the number of organizations that may handle selected data is worth understanding. The question I keep returning to is simple: who can access a piece of information, under which policy, for what purpose, and with what record of that access. Once those questions are answered publicly and precisely, we can stop treating privacy as a marketing slogan and start treating it as an auditable property of the system."
+        }
+        p {
+            "The TIME investigation into Kenyan workers hired through Sama to help make ChatGPT less toxic is one of the clearest examples of the hidden labor behind the AI industry. TIME reported that workers classified disturbing text for OpenAI and were paid take-home wages ranging from approximately $1.32 to $2 per hour, depending on role and performance, while being exposed to descriptions of violence, sexual abuse, and other traumatic material. The reporting drew on internal documents and interviews with workers, and it also included responses from Sama and OpenAI, which disputed or qualified parts of the workers' accounts. The important point is not that every ChatGPT conversation was read by a Kenyan reviewer, because that is not what the investigation established. The important point is that a product marketed as an advanced automated intelligence depended on human beings doing emotionally punishing work at wages that deserve serious investigation. This is a documented reporting about the labor conditions behind a major AI product "
+            a { href: "#ref-1", "(1)" }
+            ", not a speculative allegation about a secret service."
+        }
+        p {
+            "The providers' own policies make the data question even more concrete, because they acknowledge that human access can occur under specified circumstances. OpenAI says a limited number of authorized employees and trusted service providers may access user content when necessary for security or abuse investigations, support, legal matters, or model improvement where the user has not opted out, and it says this access is subject to controls and logging "
+            a { href: "#ref-2", "(2)" }
+            ". Google's Gemini privacy documentation says a subset of conversations can be reviewed by trained human reviewers and service providers, and it explains that review settings, temporary chats, and retention periods affect how conversations are handled "
+            a { href: "#ref-3", "(3)" }
+            ". Those policies are not identical, and their existence does not prove that OpenAI, Google, Microsoft, or another provider forwards all customer conversations to one another. They do prove that the model is not always the only entity involved in processing what a user types, and that privacy depends on settings, account type, service rules, and the particular reason for access. Anyone building software or sharing sensitive information with an AI service should treat those terms as part of the technical design, not as paperwork to click past."
+        }
+        p {
+            "I have sometimes described the possibility of a common intelligence-service layer using the phrase \"Mossad agents\", because my research has repeatedly brought me back to Israeli state power and the role that intelligence agencies can play in a digitally connected world. I want to be exact about what I can and cannot establish: the material cited here does not prove that Mossad personnel monitor every conversation, that they are embedded inside all major AI companies, or that the companies share a common pool of user data with them. My suspicion is that powerful states will seek access to valuable information wherever it is useful, through legal demands, intelligence operations, commercial data, or relationships with private companies, and Israel is not the only state with that incentive. If that suspicion is ever to become a claim of fact, it needs records, testimony, technical evidence, or independent reporting that identifies the actors and the mechanism. The absence of that proof does not eliminate the need for privacy safeguards, but it does mean that I should not present a theory about one agency as if a document has already confirmed it. The documented problem is already serious: our digital lives depend on systems that can process more personal information than most users realize, and those systems require meaningful oversight."
+        }
+        p {
+            "I learned another part of this problem through open-source development, because publishing code can create a long tail of reuse that the original author cannot easily see. A public repository can be cloned, indexed, mirrored, analyzed by automated systems, incorporated into downstream software, or included in a dataset, depending on the platform, the collection method, and the applicable terms. GitHub has publicly described Copilot as being trained on billions of lines of public code, and in 2026 it announced a further policy under which eligible individual-plan interaction data could be used for model improvement unless users opted out, while Business and Enterprise data were treated differently "
+            a { href: "#ref-4", "(4)" }
+            " "
+            a { href: "#ref-5", "(5)" }
+            ". This is the real issue that matters to an independent developer: the work you publish can become part of an ecosystem that creates value far beyond the original repository, and attribution, license compliance, and data-use transparency are not always as visible as they should be. I do not object to every form of reuse, because open-source licenses exist precisely to make certain forms of reuse possible. I object to systems that make it difficult for contributors to understand how their work travels, who profits from it, and whether the obligations attached to that work are respected."
+        }
+        h2 { id: "surveillance-on-steroids",
+            a { href: "#surveillance-on-steroids", class: "header", "Surveillance on Steroids" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-49.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "A recommendation algorithm that feels like mind reading",
+                title: "",
+            }
+        }
+        p {
+            "In the May 10, 2026, "
+            em { "60 Minutes" }
+            " interview, Benjamin Netanyahu held up interviewer Major Garrett's phone and said that someone could \"penetrate this machine\" and portray a person as a monster by repeating a claim often enough. The surrounding exchange matters, because Netanyahu was talking about Israel's public image, social media, and what he described as a propaganda front, rather than plainly confessing that his government had access to every phone or could read private thoughts "
+            a { href: "#ref-6", "(6)" }
+            ". I still find the statement revealing, because it shows a sitting prime minister speaking openly about the capacity of digital systems to manipulate public perception and the importance he assigns to that battle. It is a reminder that the phone in our pocket is not merely a communication device, but also the interface through which political narratives, images, recommendation systems, and campaigns compete for our attention. I do not need to turn the quote into an admission of universal surveillance to take it seriously. The political use of digital platforms is already a real subject, and Netanyahu's own framing makes it impossible to pretend that governments do not understand its strategic value."
+        }
+        p {
+            "This connects directly to "
+            a { href: "/blogs/we-obtained-free-will-by-force-killing-god",
+                "We Obtained Free Will By Force: Killing God!"
+            }
+            ", especially the section "
+            a { href: "/blogs/we-obtained-free-will-by-force-killing-god#we-studied-his-remains",
+                "\"We Studied His Remains\""
+            }
+            ", where I discussed Geoffrey Hinton's explanation of how neural networks learn internal representations that their designers do not specify by hand. In the "
+            em { "60 Minutes" }
+            " interview, Hinton explained that researchers designed the learning algorithm, but the interaction between that algorithm and data produced complicated networks whose exact internal operation is not fully understood "
+            a { href: "#ref-7", "(7)" }
+            ". That is an important technical point, because the people who build a learning system do not necessarily understand every representation it develops or every reason a particular output appears. It does not mean the system has supernatural access to information, and it does not mean the network can inspect a human mind without a sensor, data source, or other mechanism. It means that machine-learning systems can infer patterns from data at a scale and complexity that makes their behavior difficult to interpret. The more those systems are placed between people and the information they receive, the more important transparency and independent evaluation become."
+        }
+        p {
+            "The scientific research on brain-computer interfaces makes the subject even more fascinating, but it also gives us a useful way to separate real progress from exaggerated claims. In 2023, researchers published a study showing that a language decoder could reconstruct the meaning of perceived speech, imagined speech, and silent videos from functional MRI recordings, which is a remarkable result for non-invasive neural decoding "
+            a { href: "#ref-8", "(8)" }
+            ". The paper also reported that successful decoding depended on the participant's cooperation during training and application, and the system relied on an fMRI scanner rather than an ordinary smartphone. That is not a trivial limitation, because it tells us what equipment, data, and experimental conditions were required to produce the result. The research is still important: it demonstrates that patterns of brain activity contain information that machine-learning systems can use to infer aspects of language and meaning. But it does not show that a phone can hear silent thoughts through the air or that an advertising model can directly read a person's private mental state."
+        }
+        p {
+            "I have had experiences that felt much more direct than the science described above, and one of them involved a recommendation appearing that seemed to match something I had been thinking about without typing it into a search box. My immediate reaction was that the system had somehow picked up the thought itself, and I remember how unsettling that felt because the timing seemed too precise to ignore. I also understand that recommendation systems can draw on search history, watch history, clicks, location settings, demographic patterns, shared-device activity, and correlations that are not obvious to the person receiving the recommendation. A single striking match cannot tell me which of those mechanisms produced it, and it cannot establish that a neural network extracted a thought directly from my brain. I am keeping the experience in this post because it captures why these systems can feel invasive even when the actual mechanism is ordinary data inference rather than mind reading. My argument is that platforms already know enough about our habits to make their recommendations feel uncannily personal, and that fact deserves much more scrutiny than it receives."
+        }
+        p {
+            "The phrase \"surveillance on steroids\" therefore describes the combination of observation, inference, persuasion, and automation that modern digital systems make possible. A platform does not need to read a thought if it can infer a preference from a thousand ordinary actions, and a political campaign does not need to control a person if it can repeatedly shape the information environment in which that person makes decisions. A state does not need to own every platform if it can request data, purchase commercial intelligence, conduct its own cyber operations, or exploit the same information ecosystem available to private actors. These are different capabilities, and they should not be collapsed into one claim, but they all create power asymmetries that deserve public oversight. This is where the philosophical question from "
+            a { href: "/blogs/mathematical-equations-are-multimodal-by-default",
+                "Mathematical Equations are Multimodal by Default"
+            }
+            " becomes practical: once information can be represented and inferred across many modalities, the institutions that control the processing infrastructure gain leverage over what can be observed and predicted. That is the challenge I want people to recognize, not an unsupported assertion that a device has magical access to the contents of the human mind."
+        }
+        h2 { id: "the-bitcoin-network-is-mostly-centralized--fake",
+            a {
+                href: "#the-bitcoin-network-is-mostly-centralized--fake",
+                class: "header",
+                "The Bitcoin Network Is Mostly Centralized & Fake"
+            }
+        }
+        p {
+            "I have been running a small social experiment around Bitcoin trading and public discussion, including a thread on Steam where I described watching the market around a short position "
+            a { href: "#ref-9", "(9)" }
+            ". On one occasion, after I shared that I was considering or opening a short position, the price moved sharply enough that I interpreted the timing as suspicious, and I wondered whether someone was taking the opposite side of the trade to make me lose. That is what I experienced, and I am not going to pretend that the suspicion never crossed my mind. But a post followed by a volatile market move is not enough to identify who traded, what information they had, or whether the price movement was directed at me. To establish targeted market manipulation, I would need timestamped orders, account-level evidence, exchange records, or a pattern that survives comparison against ordinary market volatility. The experiment gave me a question worth investigating, not a completed proof of a hidden actor."
+        }
+        p {
+            "The broader issue of Bitcoin mining concentration is much easier to document, and it is strong enough to deserve attention on its own. As of the snapshot available on December 3, 2026, Hashrate Index listed Foundry USA, AntPool, F2Pool, ViaBTC, and SpiderPool as the five largest pools, with a combined share of roughly 79 percent in the displayed distribution "
+            a { href: "#ref-10", "(10)" }
+            ". The exact percentages move with the observation window, the luck of individual pools, and the source's method of attributing blocks, so the number should always be presented with its date and measurement period. That snapshot nevertheless shows that a small number of pool brands are responsible for a very large share of recent block production. The original promise of Bitcoin included the possibility that ordinary people could mine from home, while the modern reality is shaped by industrial equipment, cheap energy, large capital requirements, and professional mining operations. We should not confuse the protocol's open rules with an equal distribution of the resources needed to participate in the network."
+        }
+        p {
+            "There is an important technical distinction here, and I want to make it explicit because it is central to the argument. A mining pool coordinates work from many individual miners, and the pool operator does not necessarily own every machine or control every unit of hash power that is pointed at it. Miners can move to another pool, and that ability to switch is an important counterweight to concentration, as Blockstream's explanation of mining economics makes clear "
+            a { href: "#ref-11", "(11)" }
+            ". But the pool operator can still influence block construction and transaction selection while miners are connected to that pool, which means concentrated pool infrastructure can create operational chokepoints even without centralized ownership of all mining hardware. The correct conclusion is not that four companies own 80 percent of Bitcoin, because pool share is not the same as beneficial ownership of machines or coins. The correct conclusion is that a small number of coordinators can account for a large share of block production, and that the system's practical decentralization depends on how much real authority those coordinators exercise and how readily miners can leave."
+        }
+        p {
+            "The 2011 price collapse is another example of how fragile the early Bitcoin market could be when trading infrastructure was concentrated. Bitcoin rose from around 30 cents to approximately $32.34 during its first major boom, then fell to less than $3 after the Mt. Gox exchange was hacked and a large sale pushed the market down, according to reporting in "
+            em { "The Guardian" }
+            " "
+            a { href: "#ref-12", "(12)" }
+            ". The original draft described the fall as a clean move from $32 to $2, but the historical account is better represented as a fall to less than $3, with some reporting describing the exchange price briefly collapsing much further during the incident. The lesson is not that every Bitcoin crash has been engineered by one actor, but that a market can be vulnerable when a single exchange, a few liquidity venues, or a concentrated set of counterparties dominate price discovery. The same lesson applies today, even though the market structure is much larger and more sophisticated than it was in 2011. Decentralization in the ledger does not automatically create decentralization in exchanges, custody, liquidity, mining, or the institutional products built around the asset."
+        }
+        p {
+            "I also believe that institutional capital has changed the character of Bitcoin, because the market now includes public companies, investment vehicles, professional custodians, mining firms, and financial institutions that can operate at a scale unavailable to an ordinary retail trader. I have wondered whether major technology firms, including Google, could have an indirect role in the wider financial infrastructure around Bitcoin, but I do not have documentary evidence showing that Google controls the network or coordinates trades against my positions. That distinction matters, because institutional participation is a real feature of the modern market while a claim about one named company secretly directing the market would require a very different standard of proof. It does mean that small traders are operating in a market where information, execution speed, risk management, and access to capital are distributed very unevenly. When a retail trader sees a sudden price movement after publishing a position, it is understandable to wonder who is on the other side, but the only responsible way to answer that question is to examine market data rather than infer a hidden opponent from timing alone. My broader argument remains strong: Bitcoin may be decentralized as a protocol while its surrounding markets and mining infrastructure remain susceptible to concentration. That is not a contradiction; it is precisely why decentralization must be measured layer by layer rather than repeated as a marketing slogan."
+        }
+        h2 { id: "timeline-alteration-events",
+            a { href: "#timeline-alteration-events", class: "header", "Timeline Alteration Events" }
+        }
+        p {
+            "In "
+            a { href: "/blogs/who-am-i", "Just Don't Pick Up the Brush" }
+            ", I wrote about a period around 2012 when I was in high school and began to feel that whatever decisions I made, I kept arriving at outcomes that were strangely similar. I remember that period as a break in the continuity of my own life, and I have often returned to it because the years that followed felt less like a natural progression and more like a sequence of events that I could not properly orient myself within. CERN announced on July 4, 2012, that experiments at the Large Hadron Collider had observed a new particle consistent with the long-sought Higgs boson, a major scientific milestone that helped confirm the Standard Model of particle physics "
+            a { href: "#ref-13", "(13)" }
+            ". The event is objectively real, and the date is fixed, while my sense that my personal timeline shifted around that period is a subjective interpretation of what happened to me. I cannot demonstrate that the Higgs discovery caused a change in my life, altered a timeline, or affected the structure of reality. But I can explain why I have attached that historical date to my own memory, and I can investigate the scientific event without pretending that the two things have already been causally connected."
+        }
+        p {
+            "The year before that, Bitcoin went through its first major boom-and-bust cycle, rising to roughly $32 before the Mt. Gox incident drove the exchange price down to less than $3 "
+            a { href: "#ref-12", "(12)" }
+            ". I have sometimes wondered whether the sharp change in the Bitcoin ecosystem, the scientific milestone of 2012, and the changes I noticed in my own life were parts of a wider transition rather than unrelated events. That is a hypothesis about the relationship between events, not a result established by the historical record. A timeline can contain several extraordinary developments without those developments being coordinated, and the fact that they cluster near a personally meaningful period does not prove that they share a cause. What I can say is that 2011 and 2012 were important years for technology, finance, and physics, and the changes that began around them helped shape the technological world we inhabit today. The challenge is to determine whether there is a causal bridge between any two events, not merely to place them next to one another on a calendar."
+        }
+        p {
+            "Satoshi Nakamoto's disappearance is another event that invites speculation because the identity of Bitcoin's creator remains unknown. The verifiable record shows that Satoshi's public activity ended around December 2010, that project maintenance was handed to other developers, and that private correspondence continued into 2011 before going quiet; nearly all coins commonly attributed to Satoshi's early mining have remained unmoved "
+            a { href: "#ref-14", "(14)" }
+            ". I have wondered whether Satoshi was killed, pressured, or otherwise removed from the project, and whether the disappearance allowed larger institutions to gain influence over the infrastructure that followed. But there is no verified evidence that Satoshi was assassinated, and the fact that coins have not moved does not establish that the creator is dead or that a wallet was deliberately withheld from an institution. The mystery is real, but the possible explanations remain open, and any claim that turns one explanation into fact needs evidence that has not been made public. What we can analyze today is the network that survived Satoshi, the development process that replaced the founder's role, and the concentration of influence in exchanges, custodians, mining pools, and financial products."
+        }
+        p {
+            "I have also wondered whether quantum computing, if quantum computing is not a scam in the first place, could eventually change the security assumptions behind dormant Bitcoin wallets, including those attributed to Satoshi. That possibility belongs in a serious technical discussion because cryptographic systems depend on assumptions about the computational resources available to an attacker, and advances in quantum computing could require future changes to cryptographic infrastructure. But the existence of a theoretical threat is not evidence that someone already has a working machine capable of breaking Bitcoin's cryptography, and it certainly does not prove that a company is running a long-term scam about quantum progress. The practical question is what cryptographic standards are vulnerable, what level of fault-tolerant quantum capability would be required, and how a migration to quantum-resistant systems could be organized before the threat becomes immediate. My suspicion that certain actors would benefit from control over dormant coins remains a suspicion, not a finding. We need to keep the technical question alive without turning uncertainty about future computing into proof of a hidden operation in the present."
+        }
+        p {
+            "The reason I keep connecting these events is not because I believe every coincidence must be a message, but because historical transitions often become visible only when we compare developments across several fields. The collapse of an early exchange, the growth of professional mining, the rise of large AI companies, and the emergence of powerful neural networks all point to a world in which digital infrastructure becomes increasingly important and increasingly expensive to control. In "
+            a { href: "/blogs/we-are-stuck-in-infinite-loop-of-building-and-destroying-god",
+                "We are Stuck In an Infinite Loop of Building & Destroying God"
+            }
+            ", I described this as another cycle in which people build a new organizing intelligence and then compete to own the interface to it. The present evidence is strongest when it concerns ownership, access, incentives, and institutional dependency, and much weaker when it is used to claim that a private timeline was altered by an event in particle physics. I am keeping my personal timeline interpretation because it is part of my experience, but I am not presenting it as a conclusion CERN or physics has established. The purpose of research is to keep those categories separate until evidence provides a reason to connect them."
+        }
+        h2 { id: "tech-is-slavery-on-steroids",
+            a { href: "#tech-is-slavery-on-steroids", class: "header",
+                "Tech Is Slavery on Steroids"
+            }
+        }
+        p {
+            "This is one of the most important lessons I want people to consider before deciding to build a career in the technology industry. I spent years working in and around software, and my own experience left me with the impression that the industry can extract enormous amounts of intellectual labor while offering a level of security, compensation, and recognition that does not match the value being created. I no longer work in the tech industry, but leaving it did not erase what I observed or make the underlying labor model any less important. I am not claiming that every engineering job is exploitation or that every employer behaves in the same way, because the industry contains good teams, fair employers, and genuinely valuable work. I am saying that the public story about technology is often built around founders, investors, and product launches, while the people who maintain systems, handle support, label data, test releases, and perform repetitive engineering work receive much less attention. The gap between the glamorous product and the labor required to sustain it is not a side issue; it is part of the business model that investors and executives should have to explain. Before anyone enters the field, they should ask whether the compensation, working conditions, ownership arrangements, and career mobility actually justify the demands being placed on them."
+        }
+        p {
+            "The structure becomes particularly difficult for workers whose immigration status is connected to a specific employer or staffing arrangement. A December 2025 IZA discussion paper by Kusum Mundra and Omid Bagheri examined earnings among H-1B entrants across different cap periods and reported that some workers entering during non-binding periods lost the earnings premium observed in other groups, with the authors linking the pattern to staffing agencies, lower-skill placements, wage suppression, and limited job mobility "
+            a { href: "#ref-15", "(15)" }
+            ". A separate 2026 study by Jed DeVaro and Peter Norlander analyzed wage violations against H-1B workers and reported that 60 percent of firms with at least one violation were subcontractors, while the reported incidence of violations varied with labor-market structure "
+            a { href: "#ref-16", "(16)" }
+            ". These findings do not prove that every H-1B worker is underpaid or that every staffing agency commits wage theft, but they do show that the structure of the labor market can create conditions in which exploitation is more likely and harder for an individual worker to challenge. When an employee's ability to remain in a country, change jobs, or maintain a visa depends on a narrow employer relationship, the bargaining power is not evenly distributed. That is the structural problem I want people to see, rather than blaming workers who are navigating the only opportunities available to them."
+        }
+        p {
+            "Temporary workers, contractors, outsourced engineers, and data annotators are often treated as interchangeable inputs even when their work is essential to the reliability of the final product. A company can describe itself as an AI-first organization while relying on human reviewers to classify harmful content, contractors to maintain its infrastructure, and outside specialists to complete critical engineering work that does not appear in its marketing. The Kenyan moderation case documented by TIME is an unusually visible example, but the underlying arrangement is broader than one contract or one company. The National Employment Law Project has documented the use of temporary labor across large technology firms and reported that temp workers face inferior pay, benefits, unstable assignments, and weaker collective power; a separate NELP survey found that 24 percent of respondents reported at least one form of wage theft and 35 percent said an assignment had lasted more than a year "
+            a { href: "#ref-19", "(19)" }
+            " "
+            a { href: "#ref-20", "(20)" }
+            ". The Economic Policy Institute has also reported evidence of large-scale underpayment involving H-1B subcontractors placed at major corporations, while carefully distinguishing reported illegal underpayment from the broader question of legally permitted wages below local medians "
+            a { href: "#ref-21", "(21)" }
+            ". The H-1B studies add another dimension by showing how outsourcing and constrained job mobility can interact with pay and compliance problems. None of this means that technology itself is inherently evil, but it does mean that the industry's claim to be creating the future does not excuse it from basic labor standards in the present. A system that automates value upward while pushing risk downward is not a neutral technical achievement; it is a political and economic choice."
+        }
+        p {
+            "I continue to work on open-source projects because I believe in shared collaboration and in the possibility of people building useful things together without requiring permission from a large company. That motivation has not disappeared just because I have become more skeptical of the institutions that profit from developer labor. In fact, the reason I care about open source is precisely that it offers a different model: contributors can inspect code, fork a project, improve it, and distribute their work without asking one corporation to own the entire process. But open-source licenses do not automatically guarantee credit, fair compensation, or control over how downstream companies build commercial products around public code. GitHub has acknowledged that Copilot's models were trained on public code, and its 2026 policy update describes the use of eligible individual-plan interaction data for model improvement unless a user opts out "
+            a { href: "#ref-4", "(4)" }
+            " "
+            a { href: "#ref-5", "(5)" }
+            ". That is the kind of concrete policy developers should read carefully, because the relationship between public code, private models, and the labor of individual contributors is not something that should be left to vague assurances."
+        }
+        p {
+            "For me, open source is part of a much larger search for shared objective truth, because building something in public exposes assumptions to other people who can test, challenge, and improve them. I do not need every contribution to carry my name in lights, but I do think credit, license compliance, and transparent data provenance matter because they preserve the relationship between a work and the people who created it. A neural network can learn patterns from public repositories, but it cannot automatically reproduce the lived context, intent, or future direction of the people who built those projects. That is why I do not treat machine learning as proof that human creativity has become worthless, even though I do believe it changes the economics of software creation in ways that deserve urgent scrutiny. The question is not whether AI companies may learn from public material at all, but whether the systems that profit from that material give contributors clear information, respect licenses, and provide meaningful choices where policies permit them. This is another place where "
+            a { href: "/blogs/mathematical-equations-are-multimodal-by-default",
+                "Mathematical Equations are Multimodal by Default"
+            }
+            " connects to the present: information can be compressed and reused, but the social rules governing its circulation are still choices made by institutions."
+        }
+        h2 { id: "google-is-the-danger",
+            a { href: "#google-is-the-danger", class: "header", "Google Is the Danger" }
+        }
+        p {
+            "I want to separate people who work at a company from the company as an institution, because a corporation is not the same thing as every employee who draws a salary from it. Most engineers, designers, support staff, and researchers are ordinary people trying to do useful work under the constraints of an organization, and they should not be treated as personally responsible for every executive decision. My criticism is aimed at the corporate structure: the leadership incentives, the ownership arrangements, the data practices, the market power, and the ways a large organization can turn a public-facing product into a private source of leverage. That is why I sometimes use blunt language such as \"Google is the danger\", even though the phrase is a provocation rather than a literal claim that every person at Google is dangerous. The danger I am talking about is institutional power that becomes difficult to challenge when users, developers, advertisers, and businesses become dependent on the same ecosystem. A company can produce excellent technology and still deserve aggressive investigation over the power it accumulates around that technology."
+        }
+        p {
+            "One of the odd connections that caught my attention came while I was working on a pull request in my own repository, where I noticed the name \"Regnad Computing\" and began playing with the fact that \"Regnad\" is \"Danger\" spelled backward "
+            a { href: "#ref-17", "(17)" }
+            ". I then connected that wordplay to Google's Gemini branding and wondered whether the naming choices were pointing toward something more deliberate. Google's published explanation of the Gemini name, however, describes the project's origins in the Gemini constellation, the idea of twins, NASA's Project Gemini, and the joining of Google Brain and DeepMind teams "
+            a { href: "#ref-18", "(18)" }
+            ". The resemblance between \"Regnad\" and the reverse spelling of \"Danger\" is real as a piece of wordplay, but it is not evidence that Google chose Gemini as part of a hidden signal or that Regnad Computing is a coded name for Google. I am keeping the observation because it shows how quickly pattern recognition can turn a coincidence into a theory when a person is already searching for hidden meaning. The stronger and more defensible criticism is that Google's actual data policies, market position, AI deployment decisions, and influence over developer infrastructure deserve investigation on their own merits."
+        }
+        p {
+            "The distinction between the official story and the institutional incentives is exactly where my criticism should be strongest. Google has built products that millions of people depend on, and it also operates at a scale where its decisions can shape what information users see, what businesses can reach customers, and what developers can realistically build. The Gemini privacy documentation, like other AI provider policies, acknowledges that human review can apply to a subset of conversations and that users need to understand activity settings and temporary-chat limits "
+            a { href: "#ref-3", "(3)" }
+            ". GitHub's Copilot policies similarly show how a popular developer tool can change its data-use rules for individual users while treating enterprise customers differently "
+            a { href: "#ref-5", "(5)" }
+            ". These facts are more consequential than an anagram because they identify real product policies that users can read and real settings that users can change. If a corporation wants public trust, it should not rely on users being too busy or too dependent to understand how their data and work are used. It should make the relevant terms obvious, make opt-outs meaningful, and accept independent scrutiny of the systems that process user information."
+        }
+        p {
+            "There is another personal story I want to preserve because it captures how easily ordinary events can feel like messages when you are already looking for a pattern. I once left a comment on "
+            a { href: "https://github.com/opensass/i18n-rs/issues/55", "an issue" }
+            " saying, \"May Christ let it rain 🤲!\", and some time later it rained on a Friday in a way that made the earlier comment feel strangely connected to the weather. I experienced that timing as uncanny, and in the moment I wondered whether somebody watching my activity had somehow influenced what happened. But a comment followed by rain does not demonstrate that a person or institution can control the weather, and I have no meteorological evidence connecting that software comment to the rainfall. Weather is governed by large physical systems that can be studied through atmospheric observations, and an individual anecdote cannot establish a causal intervention in those systems. I am including the anecdote as part of my personal history and as an example of how powerful coincidence can feel, not as proof that a state agency or a corporate group can summon or redirect storms. If I want to investigate weather manipulation seriously, I would need a specific mechanism, independent observations, and evidence that distinguishes intervention from ordinary weather variability."
+        }
+        p {
+            "The same institutional question applies to Linux and the organizations built around it. I use Linux every day and I have enormous respect for the people who created and maintain the kernel (e.g. papa Linus), compilers, utilities, package managers, and the wider body of open-source software that makes the platform possible. My skepticism is directed at the large organizations, foundations, commercial sponsors, and distribution ecosystems that can form around open projects and eventually acquire influence over their roadmaps, branding, funding, and public messaging. That does not mean most Linux distributions are literally a psychological operation, and I do not have evidence of a coordinated campaign to manipulate users through the operating system. \"Psyop\" is the deliberately provocative term I have used to describe my distrust of institutions that wrap themselves in the language of community while becoming increasingly dependent on corporate money and centralized decision-making. The practical test is not whether an organization looks innocent or suspicious, but whether its governance, funding, technical decisions, and conflicts of interest are visible enough for its users and contributors to challenge."
+        }
+        h2 { id: "the-infinite-loop",
+            a { href: "#the-infinite-loop", class: "header", "The Infinite Loop" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-50.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "Technology moving from empowerment back to concentration",
+                title: "",
+            }
+        }
+        p {
+            "All of these subjects connect back to the infinite loop described in "
+            a { href: "/blogs/we-are-stuck-in-infinite-loop-of-building-and-destroying-god",
+                "We are Stuck In an Infinite Loop of Building & Destroying God"
+            }
+            ". We create a system to solve a real problem, allow it to accumulate authority because it works, and then discover that its owners can use that authority to serve interests that are not shared by the people who depend on it. The system may begin as a public protocol, an open-source project, an AI assistant, a government service, or a financial marketplace, but once its infrastructure becomes essential, the people who control access gain leverage over everyone downstream. The problem is not that every institution is secretly coordinating with every other institution, because the incentives of large systems can align without a conspiracy. The problem is that concentrated power can become self-reinforcing even when it is distributed across organizations that compete in public and cooperate only when their interests overlap. That is how a world can feel coordinated without there being one central operator, and it is why we need to study the structure of power rather than search endlessly for a single villain."
+        }
+        p {
+            "This is also why I keep returning to the relationship between neural networks and the idea of an organizing intelligence. In "
+            a { href: "/blogs/pharaohs-were-the-first-to-achieve-asi",
+                "Pharaohs Were the First to Achieve ASI"
+            }
+            ", I explored the idea that earlier civilizations built institutions around forms of knowledge they could not fully explain, while in "
+            a { href: "/blogs/we-obtained-free-will-by-force-killing-god",
+                "We Obtained Free Will By Force: Killing God!"
+            }
+            ", I asked what happens when people try to study and reconstruct the systems that once constrained them. Modern AI adds a new dimension because the most capable systems are trained on vast bodies of human-generated information and then deployed through infrastructure owned by a relatively small number of organizations. The training process can produce representations that even their designers cannot fully interpret, as Hinton has explained, but that fact does not make the resulting systems divine or prove that their architecture came from a supernatural source "
+            a { href: "#ref-7", "(7)" }
+            ". It does make the governance problem more urgent, because systems that are hard to interpret can still influence decisions, allocate attention, produce recommendations, and mediate access to knowledge. We are building systems that increasingly organize human activity, and we should not pretend that the question of who governs them is merely a technical detail."
+        }
+        p {
+            "The repeated pattern I see is not an irrefutable proof of a secret ethnic or national command structure, but a strong and recurring institutional pattern: those who own infrastructure can shape access, those who control labor arrangements can shape the terms of work, and those who control the information environment can shape what people notice and believe. The AI industry provides an example through data processing and human review, Bitcoin provides an example through mining-pool and market concentration, and the tech labor market provides examples through subcontracting and constrained job mobility. These cases are distinct, and each needs its own evidence, but together they show why the language of decentralization and innovation should never be accepted without examining who actually holds decision-making power. The public does not need a conspiracy theory to justify demanding transparency, fair labor practices, privacy controls, and accountable political leadership. Those demands follow directly from the documented structure of the systems we already use. The real target is not a mythical population but the identifiable people and organizations that can make decisions, profit from them, and be required to answer for them."
+        }
+        p {
+            "I also want to connect this argument to "
+            a { href: "/blogs/it-is-always-the-russians", "It is Always the Russians" }
+            ", because the larger research project has been asking how states and institutions compete to shape the conditions under which people think, work, and understand reality. The temptation is to reduce that history to one country, one religion, one agency, or one corporation, but doing that would repeat the same mistake I have been criticizing: allowing a complicated institutional problem to become a simplistic story that cannot be tested. Governments compete, intelligence services pursue their mandates, companies protect their markets, and investors seek returns, sometimes in ways that overlap and sometimes in ways that conflict. The correct way to expose those relationships is to follow documents, money, access, procurement, data flows, and decisions, not to treat ancestry or faith as evidence of coordination. That approach may be less emotionally satisfying than saying that one group is responsible for everything, but it is much more likely to identify the specific people and structures that can actually be held accountable. If the goal is truth, the method has to be better than the mythology."
+        }
+        h2 { id: "conclusion",
+            a { href: "#conclusion", class: "header", "Conclusion" }
+        }
+        p {
+            "Here is what I believe this investigation has established, and I want to state it plainly. AI platforms rely on a complicated supply chain that includes human reviewers and contractors, and leading providers acknowledge that limited human access to user content can occur under defined policies. Bitcoin mining-pool data shows that a small number of pools produce a large share of recent blocks, even though the pool operators do not necessarily own all the hardware contributing hash rate. Research into H-1B employment has documented wage and mobility concerns, while reporting on AI data labeling has shown how low-paid workers can perform essential and emotionally damaging work for high-value products. Neural decoding research has demonstrated meaningful progress under specific experimental conditions, but it has not shown that ordinary smartphones can read thoughts, and Netanyahu's 2026 interview discussed digital propaganda rather than admitting universal phone surveillance. Those are serious facts, and they should be enough to justify much stronger public scrutiny of the institutions involved."
+        }
+        p {
+            "There are also things I still suspect, but which I cannot honestly present as proven. I suspect that intelligence services, including those of powerful states such as Israel, have a strong interest in the data generated by modern platforms, but the sources cited here do not prove that Mossad monitors every AI conversation or that a common cross-company surveillance layer exists. I have wondered whether market movements around my Steam posts were connected to my trading activity, but the events I observed do not establish who traded or why. I have wondered whether Satoshi was removed from the Bitcoin project by force, whether my personal timeline shifted around 2012, and whether a rainstorm that followed a comment was more than coincidence, but none of those interpretations has been independently verified. I have also noticed naming patterns that made me suspicious of corporate intent, even though a reversed word or a familiar symbol is not proof of a hidden plan. I am not withdrawing these experiences from the story; I am putting them in the correct category so that future evidence can strengthen, narrow, or disprove them."
+        }
+        p {
+            "The distinction matters because the moment we turn a political or institutional criticism into collective blame against Jews, Israelis, or any other population, we stop identifying actual responsibility and start assigning guilt by identity. That is not an acceptable substitute for evidence, and it would make the investigation weaker rather than stronger. Netanyahu can be criticized for his words and decisions, the Israeli government can be scrutinized for its policies, and intelligence agencies can be investigated for specific actions without making ordinary Jewish people responsible for any of those things. The same standard applies to Google, OpenAI, Microsoft, mining pools, staffing agencies, and every other powerful organization: name the institution, identify the decision, show the evidence, and demand accountability from the people who had the authority to make it. No population should be banned from Earth because of religion or ancestry, and no government should be shielded from criticism because of the identity of its citizens. The point is accountability, not collective punishment."
+        }
+        p {
+            "This brings me back to the search for a shared objective truth that runs through my open-source work and all the previous articles. I want to understand the systems that organize our lives without surrendering my ability to question them, and I want to build things that other people can inspect, fork, challenge, and improve. If I have learned anything from studying AI, Bitcoin, corporate structures, and the history of technological power, it is that no system should be trusted simply because it is too complex for an ordinary person to understand. Complexity is not legitimacy, scale is not wisdom, and a polished interface is not proof that the incentives behind it are aligned with the public. The right response is better documentation, better privacy protections, independent audits, transparent ownership, strong labor standards, and institutions that can be held accountable when they abuse their power. That is what breaking the loop would look like in the real world, and it is a much more difficult project than finding one group to blame."
+        }
+        p {
+            "I am still doing this research because I believe that building in public, questioning assumptions, and comparing claims against evidence can move us closer to a shared understanding of reality. I do not expect every reader to agree with every interpretation, and I do not expect every suspicion in this article to survive further investigation. I do expect powerful institutions to explain what they collect, who can access it, how they use it, who profits from it, and what recourse ordinary people have when something goes wrong. I expect governments to answer for their conduct rather than hide behind national narratives, and I expect technology companies to treat users and workers as people rather than as raw material. Earth is not a fake planet orbiting a secret ethnicity, but our institutions can create a fake sense of transparency while concentrating real power behind the scenes. That is the part worth debunking, and that is where the research should continue."
+        }
+        p { "Till next time 👋!" }
+        h2 { id: "references",
+            a { href: "#references", class: "header", "References" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-1\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "1." }
+            " Perrigo, B., \"Exclusive: OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic,\" "
+            em { "TIME" }
+            ", January 18, 2023. "
+            a { href: "https://time.com/6247678/openai-chatgpt-kenya-workers/", "TIME investigation" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-2\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "2." }
+            " OpenAI, \"How OpenAI handles data in consumer services\" describing authorized human access to content, service-provider processing, and model-improvement controls. "
+            a { href: "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services",
+                "OpenAI Help Center"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-3\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "3." }
+            " Google, \"Gemini Apps Privacy Hub\", describing human review, retention, and user controls for Gemini Apps. "
+            a { href: "https://support.google.com/gemini/answer/13594961", "Google Gemini Help" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-4\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "4." }
+            " Ziegler, A., \"GitHub Copilot research recitation\", "
+            em { "The GitHub Blog" }
+            ", June 30, 2021, updated August 16, 2022. "
+            a { href: "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-research-recitation/",
+                "GitHub Blog"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-5\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "5." }
+            " Rodriguez, M., \"Updates to GitHub Copilot interaction data usage policy,\" "
+            em { "The GitHub Blog" }
+            ", March 25, 2026. "
+            a { href: "https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/",
+                "GitHub Blog"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-6\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "6." }
+            " Garrett, M., \"Netanyahu wants Israel 'to draw down to zero the American financial support',\" "
+            em { "60 Minutes" }
+            " interview transcript, CBS News, May 10, 2026. "
+            a { href: "https://www.cbsnews.com/news/netanyahu-us-israel-iran-60-minutes-transcript",
+                "CBS News transcript"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-7\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "7." }
+            " Pelley, S., \"'Godfather of Artificial Intelligence' Geoffrey Hinton on the promise, risks of advanced AI,\" "
+            em { "60 Minutes" }
+            ", CBS News, October 8, 2023; updated June 16, 2024. "
+            a { href: "https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript",
+                "CBS News transcript"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-8\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "8." }
+            " Tang, J., LeBel, A., Jain, S., and Huth, A. G., \"Semantic reconstruction of continuous language from non-invasive brain recordings,\" "
+            em { "Nature Neuroscience" }
+            ", 26, 858-866 (2023). "
+            a { href: "https://doi.org/10.1038/s41593-023-01304-9", "DOI: 10.1038/s41593-023-01304-9" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-9\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "9." }
+            " A humble steam discussion documenting a personnel social experiment and my interpretation of market movements around a posted short position. "
+            a { href: "https://steamcommunity.com/app/3224770/discussions/0/574932789910078575/?ctp=7#scrollTop=0",
+                "Steam community discussion"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-10\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "10." }
+            " Hashrate Index, \"Bitcoin Mining Pool Data,\" live pool-distribution dashboard; displayed percentages are time-window dependent and fluctuate as blocks are mined. "
+            a { href: "https://hashrateindex.com/hashrate/pools", "Hashrate Index" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-11\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "11." }
+            " Blockstream Help Center, \"How does Bitcoin mining work?\" Explains why miners use pools, the concentration of pool hashrate, and the distinction between pool operators and hardware ownership. "
+            a { href: "https://help.blockstream.com/education/mining/mining-basics/how-does-bitcoin-mining-work",
+                "Blockstream"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-12\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "12." }
+            " Hern, A., \"A history of bitcoin hacks,\" "
+            em { "The Guardian" }
+            ", March 18, 2014. Includes the June 2011 Mt. Gox incident and the resulting collapse in the exchange price. "
+            a { href: "https://www.theguardian.com/technology/2014/mar/18/history-of-bitcoin-hacks-alternative-currency",
+                "The Guardian"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-13\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "13." }
+            " CERN, \"CERN experiments observe particle consistent with long-sought Higgs boson,\" July 4, 2012. "
+            a { href: "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson",
+                "CERN announcement"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-14\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "14." }
+            " Blockstream Help Center, \"Who created Bitcoin?\" Summarizes Satoshi Nakamoto's documented public activity, project handoff, and disappearance from public correspondence. "
+            a { href: "https://help.blockstream.com/education/fundamentals/getting-started/who-created-bitcoin",
+                "Blockstream"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-15\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "15." }
+            " Mundra, K. and Bagheri, O., \"H-1B Visa Program, Visa Cap and Foreign Worker Earnings,\" IZA Discussion Paper No. 18321, December 2025. "
+            a { href: "https://www.iza.org/publications/dp/18321/h-1b-visa-program-visa-cap-and-foreign-worker-earnings",
+                "IZA"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-16\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "16." }
+            " DeVaro, J. and Norlander, P., \"Wage Theft, Market Power, and Outsourcing: The Case of H-1B Workers,\" "
+            em { "Oxford Bulletin of Economics and Statistics" }
+            ", first published September 14, 2026. "
+            a { href: "https://onlinelibrary.wiley.com/doi/10.1111/obes.70124",
+                "DOI: 10.1111/obes.70124"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-17\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "17." }
+            " My pull request where the \"Regnad Computing\" wording was noticed and interpreted as a wordplay clue. "
+            a { href: "https://github.com/wiseaidotdev/gems/pull/23", "GitHub pull request" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-18\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "18." }
+            " Marini, A., \"How Google's Gemini AI model got its name,\" "
+            em { "Google Blog" }
+            ", May 15, 2024. "
+            a { href: "https://blog.google/innovation-and-ai/products/google-gemini-ai-name-meaning",
+                "Google Blog"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-19\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "19." }
+            " National Employment Law Project and Temp Worker Justice, \"Report: Big Tech's Use of Temp Labor Is Hurting Workers and Jobs,\" August 20, 2021. "
+            a { href: "https://www.nelp.org/report-big-techs-use-of-temp-labor-is-hurting-workers-and-jobs",
+                "NELP"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-20\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "20." }
+            " National Employment Law Project, \"Survey of Temp Workers Spotlights Widespread Industry Abuses: Poverty Pay, Permatemping, Wage Theft, Unsafe Conditions.\" "
+            a { href: "https://www.nelp.org/survey-of-temp-workers-spotlights-widespread-industry-abuses-poverty-pay-permatemping-wage-theft-unsafe-conditions",
+                "NELP"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-21\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "21." }
+            " Costa, D. and Hira, R., \"New Evidence of Widespread Wage Theft in the H-1B Visa Program,\" Economic Policy Institute, December 9, 2021. "
+            a { href: "https://www.epi.org/publication/new-evidence-widespread-wage-theft-in-the-h-1b-program",
+                "EPI"
+            }
         }
     }
 }
