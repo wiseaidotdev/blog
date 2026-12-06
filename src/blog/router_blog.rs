@@ -92,6 +92,10 @@ pub enum BookRoute {
     WeAreStuckInInfiniteLoopOfBuildingAndDestroyingGod {},
     #[route("/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people")]
     DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {},
+    #[route(
+        "/a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me"
+    )]
+    AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe {},
 }
 impl BookRoute {
     pub fn sections(&self) -> &'static [use_mdbook::mdbook_shared::Section] {
@@ -208,6 +212,9 @@ impl BookRoute {
             }
             BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {} => {
                 use_mdbook::mdbook_shared::PageId(38usize)
+            }
+            BookRoute::AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe {} => {
+                use_mdbook::mdbook_shared::PageId(39usize)
             }
         }
     }
@@ -3153,6 +3160,67 @@ pub static LAZY_BOOK: use_mdbook::Lazy<use_mdbook::mdbook_shared::MdBook<BookRou
             BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {},
             ::use_mdbook::mdbook_shared::PageId(38usize),
         );
+        pages
+            .push((
+                39usize,
+                {
+                    ::use_mdbook::mdbook_shared::Page {
+                        title: " 40 |---| A Machine Solving An Open Problem Doesn't Impress Me. A Simple Solution Terrifies Me |---| tech |---| a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me |---| Dec 06 2026 |---| A deep critique of current LLMs open math solutions. |---| assets/images/banner_post_40.webp |---| https://dev.to/wiseai/a-machine-solving-an-open-problem-doesnt-impress-me-a-simple-solution-terrifies-me-1fm6 |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me.md"
+                            .to_string(),
+                        url: BookRoute::AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe {},
+                        segments: vec![],
+                        sections: vec![
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Announcements".to_string(),
+                                id: "the-announcements".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "A Lengthy Solution".to_string(),
+                                id: "a-lengthy-solution".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "A Formal Proof".to_string(),
+                                id: "a-formal-proof".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "A Non-Solution".to_string(),
+                                id: "a-non-solution".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Knowledge, Search, and the First Attempt"
+                                    .to_string(),
+                                id: "knowledge,-search,-and-the-first-attempt".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "A Simple Solution".to_string(),
+                                id: "a-simple-solution".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "What Should Actually Impress Us".to_string(),
+                                id: "what-should-actually-impress-us".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "References".to_string(),
+                                id: "references".to_string(),
+                                level: 2usize,
+                            },
+                        ],
+                        raw: String::new(),
+                        id: ::use_mdbook::mdbook_shared::PageId(39usize),
+                    }
+                },
+            ));
+        page_id_mapping.insert(
+            BookRoute::AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe {},
+            ::use_mdbook::mdbook_shared::PageId(39usize),
+        );
         ::use_mdbook::mdbook_shared::MdBook {
             summary: ::use_mdbook::mdbook_shared::Summary {
                 title: Some("Summary".to_string()),
@@ -3518,6 +3586,15 @@ pub static LAZY_BOOK: use_mdbook::Lazy<use_mdbook::mdbook_shared::MdBook<BookRou
                         location: Some(BookRoute::DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople {}),
                         number: Some(
                             ::use_mdbook::mdbook_shared::SectionNumber(vec![39u32]),
+                        ),
+                        nested_items: vec![],
+                    }),
+                    ::use_mdbook::mdbook_shared::SummaryItem::Link(::use_mdbook::mdbook_shared::Link {
+                        name: " 40 |---| A Machine Solving An Open Problem Doesn't Impress Me. A Simple Solution Terrifies Me |---| tech |---| a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me |---| Dec 06 2026 |---| A deep critique of current LLMs open math solutions. |---| assets/images/banner_post_40.webp |---| https://dev.to/wiseai/a-machine-solving-an-open-problem-doesnt-impress-me-a-simple-solution-terrifies-me-1fm6 |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me.md"
+                            .to_string(),
+                        location: Some(BookRoute::AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe {}),
+                        number: Some(
+                            ::use_mdbook::mdbook_shared::SectionNumber(vec![40u32]),
                         ),
                         nested_items: vec![],
                     }),
@@ -18921,6 +18998,544 @@ pub fn DebunkingEarthAFakePlanetThatRevolvesAroundTheShalomPeople() -> dioxus::p
             " Costa, D. and Hira, R., \"New Evidence of Widespread Wage Theft in the H-1B Visa Program,\" Economic Policy Institute, December 9, 2021. "
             a { href: "https://www.epi.org/publication/new-evidence-widespread-wage-theft-in-the-h-1b-program",
                 "EPI"
+            }
+        }
+    }
+}
+#[component(no_case_check)]
+pub fn AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe(
+) -> dioxus::prelude::Element {
+    use dioxus::prelude::*;
+    rsx! {
+        p { "Hey everyone 👋," }
+        p {
+            "Today I want to talk about something that has been bothering me as I watch the recent mathematical announcements coming out of OpenAI and Anthropic. We are seeing AI systems being credited with progress on problems that mathematicians have spent decades, and sometimes centuries, trying to solve. The reactions have been predictable, with people treating every announcement as another sign that machines are approaching some form of superintelligence. I understand why these results attract attention, and I am not going to pretend that producing a formally verified proof of an open mathematical problem is ordinary engineering work. But I find myself looking at these announcements from a different perspective, because producing a solution and understanding why that solution works are two very different things."
+        }
+        p {
+            "In "
+            a { href: "/blogs/all-you-have-access-to-is-knowledge-and-tools-never-intelligence",
+                "All You Have Access To Is Knowledge and Tools; Never Intelligence!"
+            }
+            ", I argued that modern AI systems have access to enormous amounts of knowledge and increasingly powerful tools, but that those capabilities should not automatically be confused with intelligence. In "
+            a { href: "/blogs/mathematical-equations-are-multimodal-by-default",
+                "Mathematical Equations are Multimodal by default"
+            }
+            ", I argued that understanding the mechanisms behind mathematical relationships matters more than reproducing descriptions of those relationships. This post continues that argument through a specific example: mathematical discovery. My position is that a machine producing a lengthy proof through enormous computational searches, multiple agents, and previously accumulated mathematical knowledge is not the thing that should terrify us. What would genuinely make me reconsider my understanding of these systems is a short, elegant, independently verified solution that exposes the missing idea behind a problem on its first documented attempt."
+        }
+        h2 { id: "the-announcements",
+            a { href: "#the-announcements", class: "header", "The Announcements" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-51.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "Everyone commenting on AI mathematics before opening the paper.",
+                title: "",
+            }
+        }
+        p {
+            "I want to establish what actually happened before discussing the philosophy, because several different mathematical announcements are currently being discussed together, and they are not all the same achievement. On September 8, 2026, OpenAI announced that an internal AI system had produced a solution to the three-dimensional Navier-Stokes existence and smoothness problem, one of the Clay Mathematics Institute's Millennium Prize Problems. The claimed construction begins with a smooth fluid at rest, applies a smooth external force, and produces a finite-time singularity while maintaining finite kinetic energy. OpenAI stated that the result establishes alternatives C and D in the official Clay problem formulation, which concern the existence of smooth forcing and initial conditions for which the required global smooth solution does not exist "
+            a { href: "#ref-1", "(1)" }
+            ". This is a very specific mathematical claim, with specific assumptions about the fluid, the initial conditions, and the external force."
+        }
+        p {
+            "What caught my attention about OpenAI's announcement was the description of how the result was produced. OpenAI reported that the group responsible for the Navier-Stokes result involved approximately 10,000 concurrent AI agents, with agents communicating, exploring different approaches, and using tools such as cached internet access and code execution. The company reported that this particular effort involved approximately 2.7 million messages and 130 billion output tokens, with the agents reaching their claimed result after approximately 88 hours. Lean formalization and verification took an additional 17 hours "
+            a { href: "#ref-1", "(1)" }
+            ". These numbers describe a large computational search operation, not a single model casually receiving a mathematical question and immediately producing a five-page proof. Different groups explored different formulations, their intermediate discoveries were consolidated, and the agents were redirected using findings produced during the search."
+        }
+        p {
+            "There is another distinction worth making because the OpenAI announcement discusses concurrent Euler-equation results as well. The Euler equations are related to Navier-Stokes, but they do not contain the viscosity term, which makes them a different mathematical problem. OpenAI explained that its own agents had produced an unforced Euler blow-up result, while the concurrent work by Tristan Buckmaster and Levent Alpöge involved a forced Euler result. These were not interchangeable with the Navier-Stokes Millennium Prize problem. A separate paper by Buckmaster and Alpöge, released on November 20, 2026, claims finite-time blow-up for three-dimensional Navier-Stokes without an external force, making it a separate and particularly interesting claim to investigate "
+            a { href: "#ref-1", "(1)" }
+            " "
+            a { href: "#ref-4", "(4)" }
+            ". I want these distinctions to remain visible because changing the equation or removing a force changes the mathematical proposition being established."
+        }
+        p {
+            "Then, on November 20, 2026, Levent Alpöge announced that he had discovered a proof of the Riemann Hypothesis while working with Claude, Anthropic's AI assistant. The Riemann Hypothesis concerns the distribution of prime numbers through the properties of the zeros of the Riemann zeta function, and it has remained one of mathematics' most famous open problems since its introduction by Bernhard Riemann in 1859. Alpöge also claimed that the method extends to the Generalized Riemann Hypothesis for Dirichlet L-functions. The initial release was a four-page announcement accompanied by an enormous Lean formalization containing approximately 175,187 files and more than 17 million physical source lines "
+            a { href: "#ref-5", "(5)" }
+            " "
+            a { href: "#ref-6", "(6)" }
+            ". This is an extraordinary amount of formal mathematical material, and I would never dismiss the work involved in producing and checking it."
+        }
+        p {
+            "Another development appeared at the end of November, this time in computational complexity theory. OpenAI and Anthropic announced Lean-verified proofs separating two algebraic complexity classes, VP and VNP, resolving a longstanding conjecture associated with Leslie Valiant. This result is related to the famous P versus NP problem, and some researchers regard it as a possible step toward understanding that larger question. But VP versus VNP is not P versus NP, and P versus NP remains open "
+            a { href: "#ref-7", "(7)" }
+            ". I think this distinction deserves attention because headlines often compress an achievement in a related mathematical problem into something much bigger than what was actually demonstrated."
+        }
+        p {
+            "These announcements are therefore evidence of several different things happening simultaneously: computational searches producing new mathematical claims, formal proof systems checking mathematical derivations, AI-assisted researchers finding new approaches, and mathematicians attempting to understand the resulting arguments. I am not going to put all of those achievements into one category called artificial intelligence becoming superintelligent. The fact that a machine has helped establish a difficult mathematical result is meaningful, but the method, the human contribution, the computational resources, and the final mathematical mechanism all matter. We need to understand what happened before deciding what it means."
+        }
+        h2 { id: "a-lengthy-solution",
+            a { href: "#a-lengthy-solution", class: "header", "A Lengthy Solution" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-52.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "The number of lines was never the number of ideas.",
+                title: "",
+            }
+        }
+        p {
+            "The first thing I want to discuss is the relationship between the size of a solution and the mathematical understanding contained within it. When Alpöge released his Riemann Hypothesis formalization, the figure of approximately 17.4 million lines of Lean code immediately attracted attention. According to the detailed line-count analysis published by Soumya Sharma, the original archive contains 17,374,215 physical lines, of which 15,531,759 are code lines, spread across 175,187 files "
+            a { href: "#ref-8", "(8)" }
+            ". Those numbers are real, but a physical source line is not equivalent to one independent mathematical insight. A formalization contains definitions, supporting results, intermediate constructions, and many details that a conventional mathematical paper might express through notation or previously established theorems. I would rather understand what the code establishes than judge its mathematical value by the size of the archive."
+        }
+        p {
+            "There was also the story about the supposed 250,000-page written explanation. This number attracted considerable attention because it fitted the popular image of an AI system producing a mathematical argument too large for a human being to understand. On November 23, Alpöge clarified in a public post that the 250,000-page figure was a joke, explaining that he found enormous numbers hilarious. He also acknowledged that the Lean code contained unnecessary material and said that criticism of its organization was reasonable "
+            a { href: "#ref-14", "(14)" }
+            ". This clarification deserves attention because it demonstrates how easily an entertaining detail can become the central story while the mathematical work receives much less careful examination. The 250,000 pages should not appear in any serious account as an actual measured length of a written proof."
+        }
+        p {
+            "The subsequent attempt to shorten the formalization is particularly interesting. On November 25, Luke Sernau and colleagues at Anthropic released a shorter Lean development based on Alpöge's proof, with Claude assisting in the work. According to Andrew Sutherland's MIT verification records, the readable edition contains 803 files and 477,124 physical lines, including approximately 299,902 code lines. The compact edition contains 794 files and 112,827 physical lines, including approximately 76,149 code lines. Both editions prove the same five headline theorems as the original formalization, covering the Riemann Hypothesis and related statements about Dirichlet L-functions "
+            a { href: "#ref-9", "(9)" }
+            " "
+            a { href: "#ref-10", "(10)" }
+            ". This is a substantial reduction, although I want to make clear that the shorter version is still a large formal development and not a five-page conventional mathematical proof."
+        }
+        p {
+            "There is another important detail in the shorter Lean repository itself. Its README describes the project as a research artifact that has passed machine checks, but explicitly says that no mathematician has read it through and that no accompanying mathematical paper is provided. Sutherland's independent verification records show that both editions compile, that their modules have been replayed through the Lean kernel, and that additional checkers accept their exported proofs. Those are meaningful technical checks, but they answer whether the formal proof objects pass the verification systems, not whether a mathematician has read and understood every mathematical idea in a conventional written argument "
+            a { href: "#ref-9", "(9)" }
+            " "
+            a { href: "#ref-10", "(10)" }
+            ". These are separate achievements, and I think treating them separately makes the entire discussion more honest."
+        }
+        p {
+            "Michael Rubinstein published another attempt to explain the original argument in conventional mathematical language. His first version appeared on November 21 and contained 164 pages, while the second working draft appeared on November 22 and contained 265 pages. He also published a 45-page outline of the shortened Lean proof, with version 1.5 dated November 27. But the distinction between an outline and a complete proof is essential here. Rubinstein explicitly states that the longer guide reduces the argument to thirteen numbered hypotheses that are not proved outright in the manuscript, while the shorter outline relies on three major theorems from the Lean development whose proofs are outlined rather than reproduced in full. He describes these documents as works in progress rather than completed conventional proofs "
+            a { href: "#ref-11", "(11)" }
+            "."
+        }
+        p {
+            "Jimmie Adriazola has also been working on human-readable reconstructions of the argument. His repository currently identifies a 79-page working account dated November 28, which explicitly leaves certain steps as hypotheses or unresolved mathematical obligations. It also contains a 117-page reconstruction following Sernau's readable Lean edition, dated November 26, and a separate 293-page reconstruction of the original archive whose correspondence with the source code remains partial. The author states directly that the shorter readable account is conditional and has not been independently verified "
+            a { href: "#ref-12", "(12)" }
+            ". We also have Yutian Li's 665-page exposition and Baiying Liu's 698-page written account, both dated November 28, 2026. Their respective Hexagon records describe the first as primarily AI-generated text and the second as a mixture of human-written and AI-generated text, with human understanding recorded as partial in both cases "
+            a { href: "#ref-13", "(13)" }
+            " "
+            a { href: "#ref-14", "(14)" }
+            "."
+        }
+        p {
+            "I want to be precise about what all these numbers mean. A 17-million-line formalization is not automatically wrong, suspicious, or inferior to a five-page proof, because formal mathematics often requires extensive supporting machinery. Equally, a short document is not automatically more trustworthy, because it can hide complicated dependencies inside previously established theorems. What interests me is the difference between a result that a computer can check and a result whose mathematical mechanism another researcher can explain and independently use. I want to understand the idea behind the proof, why it works, and which parts of the formal development are doing the actual mathematical work. The size of the output is a research question, not a verdict."
+        }
+        h2 { id: "a-formal-proof",
+            a { href: "#a-formal-proof", class: "header", "A Formal Proof" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-53.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "Two different questions. Two different responsibilities.",
+                title: "",
+            }
+        }
+        p {
+            "Since I have mentioned Lean several times, I want to explain what it does because this is one of the most important parts of the entire discussion. Lean is a proof assistant that allows mathematicians to express definitions, theorems, and mathematical derivations in a formal language. A proof is represented in a form that the system can check according to its logical rules. Its trusted kernel checks whether the submitted proof term has the required type, and this is fundamentally different from asking a language model whether its own reasoning is correct. The model does not get to decide whether its formal derivation satisfies the rules, because the proof assistant checks the formal object independently."
+        }
+        p {
+            "The Riemann Hypothesis formalization provides a good example of what independent machine verification can establish. On November 21, the Lean Focused Research Organization and the Mathlib Initiative published a joint statement expressing full confidence in Alpöge's formal proof. They reported that the original archive compiled correctly, that the statement being proved matched Mathlib's vetted formal statement of the Riemann Hypothesis, and that the exported proof had been checked by Lean's official kernel and several independently implemented proof checkers. The statement also explained that the proof was exported into an inert form so that hypothetical behavior in the original Lean source could not interfere with the independent checking process. The community explicitly certified both the mathematical statement and the proof represented by that formalization "
+            a { href: "#ref-6", "(6)" }
+            "."
+        }
+        p {
+            "This is why I do not think it is reasonable to dismiss the Riemann result by simply suggesting that Claude might have exploited a runtime bug in Lean. I have not found evidence supporting such an explanation, and the verification effort went beyond running the original project through the same software that produced it. Independent checkers examined the exported proof, and the Lean community also compared the proved theorem against the established Mathlib statement. That does not mean all software and all formal systems are beyond criticism, because every computational system has a trusted foundation. It does mean that the specific runtime-bug accusation is not supported by the evidence available for this result. We should investigate real defects if they are discovered rather than inventing them to explain a result we find surprising."
+        }
+        p {
+            "There is another distinction that becomes important when we move from the formal proof to the written mathematical argument. A proof assistant can establish that a formal theorem follows from the definitions and assumptions represented in its system, but it cannot automatically establish that an informal paper has been translated into the correct formal theorem. The translation must preserve the mathematical meaning, including all the assumptions, quantifiers, restrictions, and relationships that the author intended. If the formal statement differs from the intended proposition, the checker can still verify the formal statement perfectly. That is why the correspondence between the mathematical paper and the formal development deserves its own independent investigation."
+        }
+        p {
+            "The Clay Mathematics Institute's December 4 announcement concerning the Riemann Hypothesis reflects this distinction. CMI described the formal verification as a moment of enormous historic significance, while also saying that reaching rigorous human understanding of the result would be an arduous process. The institute also explained that its prize rules require publication in a qualifying outlet, the passage of at least two years, and general acceptance by the global mathematics community before it can consider a proposed solution for an award. Its official Riemann Hypothesis page still displays the designation Active, and no Millennium Prize has been awarded for the announcement as of December 6, 2026 "
+            a { href: "#ref-16", "(16)" }
+            " "
+            a { href: "#ref-17", "(17)" }
+            " "
+            a { href: "#ref-18", "(18)" }
+            ". I agree with the distinction the institute is making because mathematical correctness, understanding, and institutional recognition are not the same event."
+        }
+        h2 { id: "a-non-solution",
+            a { href: "#a-non-solution", class: "header", "A Non-Solution" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-54.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "A verified answer to a different question is still the wrong answer.",
+                title: "",
+            }
+        }
+        p {
+            "There is another problem that deserves more attention, and it concerns the difference between producing something that looks like a solution and actually solving the problem that was presented. A non-solution can take the form of an idea, an argument, an equation, a formal proof, or an elaborate collection of computational results that appear to address a question without establishing the specific proposition that the question requires. This is not unique to artificial intelligence, because human mathematicians can also introduce unjustified assumptions, make logical mistakes, or prove a theorem that turns out to be weaker than the original problem. What changes with AI is the speed and volume at which plausible-looking material can be produced. When the output is enormous and technically difficult to inspect, the distance between something that appears convincing and something that has actually been established can become difficult for an ordinary reader to recognize."
+        }
+        p {
+            "The OpenAI Navier-Stokes announcement provides a concrete example of why this distinction matters. On October 6, Alexander Bastounis, Fabian Circelli, and Anders Hansen published a preprint titled "
+            em {
+                "Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs"
+            }
+            ". Their argument concerns the translation of mathematical text into Lean and the possibility that an AI system can produce a formally valid proof of a proposition that does not correspond to the original written argument. They explicitly argue that the formalized Lean proof of OpenAI's announced Navier-Stokes result does not correspond to the natural-language proof. This is a serious published criticism, although it is a preprint and should be presented as the authors' claim rather than an independently settled verdict on the entire result "
+            a { href: "#ref-3", "(3)" }
+            "."
+        }
+        p {
+            "I find this criticism worth examining because a proof assistant checks the proposition it receives, not the accuracy of the process that originally created that proposition. The difference is similar to software testing, where a program can pass an extensive test suite while the test suite itself fails to represent the actual requirements. A test can be perfectly executed and still test the wrong behavior. An implementation can satisfy a specification that was misunderstood during the requirements process. The same kind of problem can happen when an informal mathematical argument is automatically translated into a formal language, and the resulting formal proof is then presented as confirmation of the original paper. The verification system may have done everything correctly while the translation remains disputed."
+        }
+        p {
+            "There is a separate public issue involving the November 20 Navier-Stokes paper by Buckmaster and Alpöge. Their 79-page preprint claims finite-time blow-up in the unforced three-dimensional Navier-Stokes equations and is accompanied by a Lean formalization of approximately 600,000 lines. The authors' GitHub repository explains that the formalization contains no data and that the certificate on which the numerical construction depends has not been included in the repository. It also says that the certificate is meant to be verified through rigorous interval arithmetic, which is not part of the Lean formalization itself, and that the package was not rebuilt after the final patch applied to the source "
+            a { href: "#ref-4", "(4)" }
+            ". These are concrete limitations in the publicly available verification material, not proof that the mathematical claim is false."
+        }
+        p {
+            "I want to be careful about what follows from these examples. I am not claiming that OpenAI deliberately produced a false proof, that Lean accepted an invalid derivation, or that Buckmaster and Alpöge's construction cannot work. Those claims would require evidence that I do not have. I am saying that the public evidence needs to be examined at several levels: the mathematical proposition, the written argument, the formal translation, the proof object, and any numerical certificate or external computation on which the result depends. The independent Navier-Stokes status tracker also distinguishes these milestones and reports that the two blow-up claims were still under evaluation, with neither having a peer-reviewed journal publication as of its December 3 review "
+            a { href: "#ref-19", "(19)" }
+            ". That is a much more accurate description than treating every announcement as a completed and universally accepted mathematical result."
+        }
+        h2 { id: "knowledge-search-and-the-first-attempt",
+            a {
+                href: "#knowledge-search-and-the-first-attempt",
+                class: "header",
+                "Knowledge, Search, and the First Attempt"
+            }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-55.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "Everyone sees the final answer. Almost nobody discusses the process that produced it.",
+                title: "",
+            }
+        }
+        p {
+            "Now I want to address the argument that these results should be expected because language models have been trained on enormous amounts of mathematical material. I have made similar arguments in previous posts, and I still believe that access to existing knowledge explains a great deal of what current models can accomplish. Modern models are trained on large quantities of information, and they can also access external tools, mathematical libraries, code execution environments, search systems, and other resources depending on how they are deployed. But I would not claim that we know every mathematical document included in their training data or that they have literally consumed the entire corpus of mathematical knowledge. The exact training datasets are not publicly documented in enough detail to support that claim, and I want to avoid presenting an assumption as an established fact."
+        }
+        p {
+            "I also want to distinguish between seeing the mathematical history of a problem and seeing its solution. An open problem is open because the accepted mathematical record does not contain a proof or counterexample that settles it. A model can learn the definitions, established theorems, partial results, known approaches, and failed attempts surrounding the problem. This gives it a very large starting point, and it may recognize connections that an individual researcher has overlooked. But access to those ingredients does not automatically establish the missing theorem. There is still a mathematical task involved in identifying which ideas combine, which assumptions are sufficient, and which deductions actually follow. I do not want to erase that task simply because I believe modern models depend heavily on patterns learned from existing knowledge."
+        }
+        p {
+            "The OpenAI Navier-Stokes experiment provides a particularly clear example of how much computation can sit between a question and a claimed solution. The company described prompting different groups of agents with multiple variants of the problem, including variants that could lead to either a proof or a disproof. It then consolidated useful discoveries using Codex, redistributed the findings across different groups, and updated the agents as a further trained version of its internal model became available. The result emerged from this process after approximately 88 hours, with another 17 hours spent on Lean formalization and verification "
+            a { href: "#ref-1", "(1)" }
+            ". I am not describing this as an insult to the researchers or engineers who built the system. I am describing the actual methodology because it is fundamentally different from a single model independently solving a problem on its first attempt."
+        }
+        p {
+            "The Riemann Hypothesis announcement also has a human research history that should not disappear from the story. In his four-page note, Alpöge explains that he had intended to work toward the problem since his student days and had spent years becoming familiar with the mathematical tools he might eventually need. He also describes working with Claude over recent months and says that the model accelerated significantly near the final stage. His own account gives the impression of a human researcher who had developed a long-term mathematical plan and collaborated with a model that helped him advance it, rather than an isolated chatbot receiving an unfamiliar problem for the first time "
+            a { href: "#ref-5", "(5)" }
+            ". That is still an extraordinary collaboration, but it is not the same experimental claim as a machine discovering a solution from nothing in one prompt."
+        }
+        p {
+            "This is why I want people to be careful with the phrase first try. A model can generate a correct response during its first visible interaction while relying on extensive pretraining, previous experiments, prompt development, retrieval systems, and external computational tools. The first answer displayed to a user is not necessarily the first attempt made by the entire research system. If we want to establish a genuine first-attempt result, we need a precise definition of what counts as an attempt. We also need the original prompt, the model version, the full interaction history, the computational budget, the external tools, the human interventions, and the rejected approaches to be documented. Without those records, first try is a description of an interface interaction, not an established fact about the research process."
+        }
+        p {
+            "I think the right interpretation is that modern AI systems are becoming increasingly capable at using accumulated mathematical knowledge, computation, and search to produce useful research results. That is a major development, and I am not going to dismiss it because it does not match my preferred definition of intelligence. But the existence of these capabilities does not establish that the systems have developed human-like understanding or the capacity to independently construct a general theory of mathematics. We need to test what they can do when familiar representations are changed, when the problem has a new structure, and when the expected solution cannot be found through a straightforward search of the patterns they have encountered. That is the kind of evidence that would make me reconsider my position."
+        }
+        h2 { id: "a-simple-solution",
+            a { href: "#a-simple-solution", class: "header", "A Simple Solution" }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-56.jpeg", ImageAssetOptions::new().with_avif()),
+                alt: "The real achievement is discovering what makes the entire problem work.",
+                title: "",
+            }
+        }
+        p {
+            "Now we arrive at the part of the discussion that actually interests me. Imagine an AI system being presented with a genuinely open mathematical problem, with a precisely stated theorem and all relevant assumptions made available. Imagine that it produces a five-page argument, and that the argument is correct, complete, and independently verified by researchers who have no connection to the organization that built the model. Imagine further that those five pages do not merely reproduce a collection of known results, but expose one missing mathematical idea that makes the entire problem fall into place. That would get my attention in a way that millions of lines of automatically generated formal code would not. I would want to know exactly how the system arrived at that idea, because the mathematical discovery itself would be the most interesting part of the achievement."
+        }
+        p {
+            "I do not want anyone to misunderstand what I mean by a simple solution, because a short proof is not necessarily an easy proof. Mathematics allows a small number of definitions and lemmas to contain an enormous amount of intellectual work, and an apparently simple argument may rely on decades of previous research. A five-page document can still depend on hundreds of established results, and a short formal theorem can hide complex machinery inside an imported library. I am not proposing that we judge mathematical intelligence by counting printed pages or measuring the length of a source file. I am interested in conceptual compression: a proof whose central mechanism is genuinely compact, whose dependencies are clearly identified, and whose structure can be explained without asking the reader to blindly trust an enormous collection of intermediate output."
+        }
+        p {
+            "There is something else that would make such a result interesting to me. A good mathematical explanation tells us why a statement is true, why the assumptions matter, and why the result would fail when those assumptions are removed. It identifies the small number of relationships that control the behavior of the entire argument. It allows another mathematician to take the same idea and apply it somewhere else, sometimes producing results that were never part of the original problem. This ability to move from a particular solution to a general method is exactly what I would like to see from a system claiming to perform mathematical reasoning. Producing the final theorem is one achievement, but discovering a reusable mathematical mechanism is another achievement entirely."
+        }
+        p {
+            "This is the reason a simple solution would actually terrify me. If a machine can look at a problem that has resisted generations of mathematical work and identify a compact argument that exposes the missing structure, then we are dealing with a different level of mathematical capability from a system that produces large collections of plausible proof steps. Such a result would suggest that the machine can identify the right abstraction, recognize which relationships matter, and construct an argument that compresses a large amount of existing knowledge into a new explanation. It would raise serious questions about how mathematicians discover concepts and how much of mathematical research can be performed by machines. I would still not claim that one proof establishes consciousness or artificial general intelligence, because those are separate questions, but I would have a very good reason to reconsider how much mathematical reasoning these systems can actually perform."
+        }
+        p {
+            "There is also a question about what first try really means, and I would want that investigated before accepting the claim. A machine can produce a result in response to one final prompt after thousands of earlier attempts, several stages of refinement, and extensive human guidance. The fact that the final interaction contains one prompt does not mean the entire research process consisted of one attempt. I would therefore want a public record of the actual experiment, including the original problem statement, the sequence of attempts, the computational resources, the external tools, the human interventions, and the intermediate proofs considered and rejected. This is not an unreasonable demand, because reproducibility is one of the foundations of scientific research. A claim that an AI solved an open problem on its first attempt becomes genuinely interesting only when the meaning of first attempt can be independently established."
+        }
+        h2 { id: "what-should-actually-impress-us",
+            a { href: "#what-should-actually-impress-us", class: "header",
+                "What Should Actually Impress Us"
+            }
+        }
+        p {
+            img {
+                src: asset!("assets/images/meme-57.jpg", ImageAssetOptions::new().with_avif()),
+                alt: "A correct answer deserves respect. A simple new idea deserves attention.",
+                title: "",
+            }
+        }
+        p {
+            "I want to be clear that my argument is not an attempt to diminish the people doing this research or deny the mathematical progress that has been reported. The Riemann Hypothesis verification effort involved substantial work by Alpöge, the Lean community, Mathlib contributors, and researchers attempting to make the result understandable. The OpenAI Navier-Stokes experiment also represents a serious mathematical and engineering effort, even though questions remain about the correspondence between its formal proof and its written argument. These are achievements that deserve careful investigation and proper credit. But giving credit to a result does not mean we should accept every interpretation attached to it. Mathematical progress does not become more meaningful simply because it is presented as evidence of an approaching superintelligence."
+        }
+        p {
+            "I would like the AI research community to adopt a clearer standard for announcing mathematical discoveries. The exact theorem should be stated, including every assumption and qualification, and the full formalization should be publicly accessible when formal verification is claimed. The relationship between the written proof and the formal theorem should be documented so that an independent researcher can establish that the computer checked the proposition actually being advertised. The proof should be checked using independent verification systems wherever possible, and the dependencies should be made visible rather than buried in an enormous collection of imported material. The computational resources, prompting history, and human contributions should also be disclosed. Once those conditions are met, the mathematical community needs time to understand the argument and determine whether the new ideas can be reused."
+        }
+        p {
+            "The Riemann Hypothesis work shows why these standards matter. We have an original formal proof that the Lean and Mathlib communities have independently checked, and we have subsequent attempts to shorten, reconstruct, and explain its mathematical structure. But the shorter Lean rewrite is still described by its authors as a machine-checked research artifact without a mathematical paper, while several written reconstructions explicitly retain hypotheses and unresolved dependencies. The Clay Mathematics Institute has acknowledged the formal verification while making clear that rigorous human understanding remains a substantial task. These are meaningful achievements at different stages, and they should be described accurately rather than compressed into one headline. The same standards should apply to the Navier-Stokes claims, where the formal verification of one statement and the correspondence of that statement to a published mathematical argument remain separate matters."
+        }
+        p {
+            "I also want to return to the argument I made in "
+            a { href: "/blogs/all-you-have-access-to-is-knowledge-and-tools-never-intelligence",
+                "All You Have Access To Is Knowledge and Tools; Never Intelligence!"
+            }
+            ". Knowledge and tools can make a system incredibly useful, and their combination can produce results that an individual researcher might struggle to obtain independently. But I still want to distinguish between accessing a large body of mathematical material, searching through possible approaches, and understanding the mechanism that makes a result true. I am willing to change my mind as the evidence develops, and I would rather be corrected by a real mathematical discovery than remain attached to an old position for the sake of consistency. What I do not want is to replace careful reasoning with excitement about a corporate announcement. We should be able to admire a result and still ask difficult questions about how it was obtained."
+        }
+        p {
+            "There is a reason I keep returning to simplicity, and it has nothing to do with making mathematical research look aesthetically pleasing. A compact explanation forces us to identify which assumptions actually matter, which ideas are doing the work, and which parts of a derivation are supporting machinery. A simple solution can reveal a relationship that was hidden beneath years of complicated notation and unsuccessful approaches. It can change how an entire field thinks about a problem, and it can give researchers a new method that remains useful long after the original theorem has been settled. That is the kind of mathematical progress I want to see from artificial intelligence. The ability to produce a correct answer is valuable, but the ability to expose the small idea that makes the answer work is what would really change my perspective."
+        }
+        p {
+            "So I will repeat the title because I believe it captures the distinction better than anything else I have written here. A machine solving an open problem through massive computation, extensive search, and an enormous body of mathematical knowledge does not automatically impress me, even when its final proof is formally correct. I am interested in what the system can explain, what it can derive, and what it can do when familiar mathematical patterns are no longer enough. A simple, verified, independently reproducible solution that reveals a genuinely new idea would be a different matter. That is what would terrify me, because it would force me to reconsider what I believe these machines are capable of doing. I do not want another mountain of output that makes people feel as though they have witnessed intelligence; I want one small idea that makes the mountain unnecessary."
+        }
+        p { "Till next time 👋!" }
+        h2 { id: "references",
+            a { href: "#references", class: "header", "References" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-1\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "1." }
+            " OpenAI, "
+            strong { "\"On the Navier-Stokes Millennium Prize Problem,\"" }
+            " September 8, 2026. Official announcement covering the mathematical claim, external forcing, multi-agent architecture, computational effort, and Lean formalization. The announcement links to the full 166-page paper, titled "
+            em { "Finite Time Blowup for Navier-Stokes" }
+            ". "
+            a { href: "https://openai.com/index/navier-stokes-solution/",
+                "OpenAI announcement and paper"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-2\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "2." }
+            " Clay Mathematics Institute, "
+            strong { "\"Navier-Stokes Announcement,\"" }
+            " September 11, 2026. The institute's response to the reported Navier-Stokes breakthrough and its description of the evaluation process. "
+            a { href: "https://www.claymath.org/news/navier-stokes-announcement/",
+                "Clay Mathematics Institute"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-3\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "3." }
+            " Bastounis, A., Circelli, F., and Hansen, A., "
+            strong {
+                "\"Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs,\""
+            }
+            " arXiv:2610.08144, October 6, 2026. A preprint examining semantic preservation in AI-generated mathematical formalizations, including a criticism of OpenAI's Navier-Stokes proof. "
+            a { href: "https://arxiv.org/abs/2610.08144", "arXiv" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-4\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "4." }
+            " Alpöge, L., and Buckmaster, T., "
+            strong { "\"Finite-time blow-up for the Navier-Stokes equations,\"" }
+            " November 20, 2026. A 79-page preprint accompanied by a Lean 4 formalization. The repository documents the missing numerical certificate and the state of the patched Lean package. "
+            a { href: "https://github.com/tristanbuckmaster/navier-stokes",
+                "Paper and companion repository"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-5\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "5." }
+            " Alpöge, L., "
+            strong { "\"Announcement and Remarks on the Riemann Hypothesis,\"" }
+            " November 20, 2026. Original four-page announcement describing the Claude-assisted Riemann Hypothesis and Generalized Riemann Hypothesis claims. "
+            a { href: "https://alpo.ge/remark.pdf", "Original PDF" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-6\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "6." }
+            " Lean Focused Research Organization and Mathlib Initiative, "
+            strong { "\"Lean verification of the Riemann Hypothesis,\"" }
+            " November 21, 2026. Joint statement certifying the theorem and formal proof, explaining the independent verification checks and comparison with Mathlib's vetted statement. "
+            a { href: "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+                "Lean Community"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-7\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "7." }
+            " Kakaes, K., "
+            strong { "\"Dual proofs of the longstanding 'VP versus VNP' conjecture,\"" }
+            " Quanta Magazine, December 3, 2026. Reporting on the OpenAI and Anthropic results and explaining why they do not settle P versus NP. "
+            a { href: "https://www.quantamagazine.org/updates/transformation/", "Quanta Magazine" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-8\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "8." }
+            " Sharma, S., "
+            strong { "\"The proof in numbers,\"" }
+            " November 27, 2026. An interactive analysis documenting physical and code-line counts for the original Alpöge Lean archive and its subsequent readable and compact rewrites. "
+            a { href: "https://riemannhypothesissolved.com/proof-in-numbers/", "Proof in Numbers" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-9\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "9." }
+            " Sernau, L., and colleagues at Anthropic, "
+            strong { "\"GRH for Dirichlet L-functions, in Lean 4,\"" }
+            " released November 25, 2026. GitHub research artifact containing readable and compact versions of the shortened Lean formalization. Its README distinguishes machine verification from mathematical read-through. "
+            a { href: "https://github.com/lsernau/grh-lean", "GitHub repository" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-10\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "10." }
+            " Sutherland, A., "
+            strong {
+                "\"Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions,\""
+            }
+            " MIT. Published checks for the November 25 repository, with the verification page last updated November 27, 2026. "
+            a { href: "https://math.mit.edu/~drew/shortgrh/", "MIT verification records" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-11\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "11." }
+            " Rubinstein, M., "
+            strong { "\"Alpöge/Claude proof of the Generalized Riemann Hypothesis,\"" }
+            " University of Waterloo. Contains the 164-page and 265-page working guides, the 45-page shortened-proof outline, and links to formal verification records. "
+            a { href: "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+                "University of Waterloo"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-12\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "12." }
+            " Adriazola, J., "
+            strong { "\"Human-readable reconstruction of the Alpöge/Claude RH argument,\"" }
+            " GitHub repository. Contains the dated 79-page, 117-page, and 293-page working manuscripts and records their outstanding mathematical obligations. "
+            a { href: "https://github.com/jimjamzola/RH-Alpoge-Reconstruction", "GitHub repository" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-13\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "13." }
+            " Li, Y., "
+            strong {
+                "\"Alpöge's proof of the generalized Riemann hypothesis for Dirichlet L-functions: A detailed exposition,\""
+            }
+            " November 28, 2026. 665-page exposition, identified by its repository as primarily AI-generated text with partial human understanding. "
+            a { href: "https://hexagonmath.org/2611.01264v1", "Hexagon Mathematics" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-14\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "14." }
+            " Liu, B., "
+            strong {
+                "\"On a complete written proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions,\""
+            }
+            " November 28, 2026. 698-page manuscript described as a mixture of human-written and AI-generated text, with partial human understanding. "
+            a { href: "https://hexagonmath.org/2611.01218v1", "Hexagon Mathematics" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-15\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "15." }
+            " Imperatrice, L., "
+            strong { "\"" }
+            " Numerama, November 24, 2026. Reporting on Alpöge's November 23 clarification of the page-count joke. "
+            a { href: "https://www.numerama.com/tech/2383299-cetait-une-blague-le-mathematicien-danthropic-revient-sur-les-250-000-pages-de-sa-preuve-de-riemann.html",
+                "Numerama"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-16\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "16." }
+            " Clay Mathematics Institute, "
+            strong { "\"Millennium Prize Problems Update,\"" }
+            " December 4, 2026. Official statement concerning the Riemann Hypothesis announcement, formal verification, and the continuing need for rigorous human understanding. "
+            a { href: "https://www.claymath.org/news/millennium-prize-problems-update/",
+                "Clay Mathematics Institute"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-17\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "17." }
+            " Clay Mathematics Institute, "
+            strong { "\"Rules for the Millennium Prize Problems,\"" }
+            " revised September 26, 2018. Official requirements for publication, elapsed time, and general acceptance before prize consideration. "
+            a { href: "https://www.claymath.org/millennium-problems/rules/", "CMI rules" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-18\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "18." }
+            " Clay Mathematics Institute, "
+            strong { "\"Riemann Hypothesis,\"" }
+            " official Millennium Prize Problem page. "
+            a { href: "https://www.claymath.org/millennium/riemann-hypothesis/",
+                "Clay Mathematics Institute"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-19\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "19." }
+            " Math.Observer, "
+            strong { "\"Navier-Stokes Existence and Smoothness,\"" }
+            " status and verification tracker, last reviewed December 3, 2026. A third-party research-status record distinguishing the OpenAI forced construction and the Buckmaster-Alpöge unforced claim, their proof artifacts, and their independent evaluation milestones. "
+            a { href: "https://math.observer/problems/navier-stokes-existence-and-smoothness/",
+                "Math.Observer"
             }
         }
     }
