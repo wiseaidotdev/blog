@@ -25,8 +25,8 @@ pub fn Features() -> Element {
                 height: 30,
                 class: "text-4xl fa-solid fa-infinity",
             }},
-            title: "Large Mathematical Models (LMMs)",
-            description: "Go beyond text. Empower your agents to encode and simulate reality precisely using pure mathematical equations.",
+            title: "LMM (Large Mathematical Model)",
+            description: "Build ethical AI systems, without GPUs, training data, or API keys.",
         },
         Feature {
             icon: rsx! {i {
@@ -43,8 +43,8 @@ pub fn Features() -> Element {
                 height: 30,
                 class: "text-4xl fa-solid fa-brain",
             }},
-            title: "Equation Discovery & Simulation",
-            description: "Agents capable of autonomous symbolic regression and simulation to predict outcomes before they happen.",
+            title: "TRAM (Text Reasoning and Applied Mathematics)",
+            description: "Generate coherent, non-repetitive English prose powered entirely by deterministic mathematics and transparent symbolic reasoning.",
         },
         Feature {
             icon: rsx! {i {

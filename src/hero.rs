@@ -27,8 +27,8 @@ pub fn Hero() -> Element {
         section {
             id: "home",
             class: format!(
-                "mt-10 min-h-screen text-center flex w-full pt-28 md:pt-32 flex-col gap-10 \
-                 items-center relative mx-auto overflow-x-hidden {}",
+                "mt-10 min-h-screen text-center flex w-full pt-28 md:pt-32 flex-col \
+                 items-center relative mx-auto overflow-x-hidden mb-5 {}",
                 section_bg
             ),
             aria_labelledby: "hero-title",
@@ -117,7 +117,7 @@ pub fn Hero() -> Element {
 
             div {
                 class: "flex w-full max-w-[606px] items-center justify-center flex-col md:flex-row \
-                        gap-4 md:gap-10 z-40 px-4",
+                        gap-4 z-40 px-4",
 
                 div {
                     class: format!(
@@ -125,18 +125,28 @@ pub fn Hero() -> Element {
                          text-xs sm:text-sm md:text-base lg:text-lg leading-snug z-40 {}",
                         text_secondary
                     ),
-                    span { class: "capitalize", "Bold challenges need bold solutions" }
+                    span { class: "capitalize", "let's build:" }
+                }
+                a {
+                    href: "https://lmm.wiseai.dev",
+                    target: "_blank",
+                    class: "flex items-center bg-green-700 hover:bg-green-800 \
+                            text-white font-bold py-2.5 px-7 rounded-xl transition-all \
+                            duration-300 z-50 whitespace-nowrap shadow-lg text-sm shrink-0",
+                    aria_label: "let's build",
+                    i { class: "fa fa-star-of-life w-4 h-4 mr-2" }
+                    "Ethical AI"
                 }
 
                 a {
                     href: "https://autogpt.wiseai.dev",
                     target: "_blank",
-                    class: "flex items-center gap-2 bg-green-600 hover:bg-green-700 \
+                    class: "flex items-center bg-red-600 hover:bg-red-800 \
                             text-white font-bold py-2.5 px-7 rounded-xl transition-all \
                             duration-300 z-50 whitespace-nowrap shadow-lg text-sm shrink-0",
                     aria_label: "let's build",
-                    i { class: "fa fa-cogs w-4 h-4" }
-                    "let's build"
+                    i { class: "fa fa-robot w-4 h-4 mr-2" }
+                    "AI"
                 }
             }
         }

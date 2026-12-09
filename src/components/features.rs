@@ -36,15 +36,15 @@ pub fn Features() -> Element {
     let features_data = vec![
         (
             "Large Mathematical Models (LMMs)",
-            "Go beyond text. Empower your super agents to encode and simulate reality precisely using pure mathematical equations.",
+            "Build ethical AI systems, without GPUs, training data, or API keys.",
         ),
         (
             "Blazing Fast Native Execution",
             "Built entirely in pure Rust, offering zero-cost abstractions and fearless concurrency for real-time ASI capabilities.",
         ),
         (
-            "Equation Discovery & Simulation",
-            "Super agents capable of autonomous symbolic regression and simulation to predict outcomes before they happen.",
+            "Text Reasoning and Applied Mathematics (TRAM)",
+            "Generate coherent, non-repetitive English prose powered entirely by deterministic mathematics and transparent symbolic reasoning.",
         ),
         (
             "Multi-Agent Architecture",

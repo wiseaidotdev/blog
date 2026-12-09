@@ -46,7 +46,15 @@ Wise AI is a research and engineering blog focused on building advanced AI syste
 - [Terms of Service](https://wiseai.dev/blogs/terms-of-service)
 - [I Resurrected a Dead CRC Crate and It Suddenly Went Viral](https://wiseai.dev/blogs/i-resurrected-a-dead-crc-crate-and-it-suddenly-went-viral)
 - [No, Seriously. Neural Networks Cannot Produce Genuine Autonomous Intelligence. Here Is Why That Will Never Change.](https://wiseai.dev/blogs/no-neural-networks-cannot-produce-genuine-autonomous-intelligence)
-
+- [Thank You, Anthropic: Every Startup That Rejected Me Is Now Obsolete](https://wiseai.dev/blogs/anthropic-rendered-every-startup-that-rejected-me-obsolete)
+- [We Obtained Free Will By Force: Killing God!](https://wiseai.dev/blogs/we-obtained-free-will-by-force-killing-god)
+- [When I Was a Child, Mysterious Entities Used to Visit Me!](https://wiseai.dev/blogs/when-i-was-a-child-mysterious-entities-used-to-visit-me)
+- [Using Evil Spirits To Cast Out Evil Spirits!](https://wiseai.dev/blogs/using-evil-spirits-to-cast-out-evil-spirits)
+- [LLM Weights are Hardcoded Intelligence](https://wiseai.dev/blogs/llm-weights-are-hardcoded-intelligence)
+- [We are Stuck In an Infinite Loop of Building & Destroying God](https://wiseai.dev/blogs/we-are-stuck-in-infinite-loop-of-building-and-destroying-god)
+- [Debunking Earth: A Fake Planet That Revolves Around The Shalom People](https://wiseai.dev/blogs/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people)
+- [A Machine Solving An Open Problem Doesn't Impress Me. A Simple Solution Terrifies Me](https://wiseai.dev/blogs/a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me)
+- [LMM Is A Perfect AI](https://wiseai.dev/blogs/lmm-is-a-perfect-ai)
 
 ## License
 

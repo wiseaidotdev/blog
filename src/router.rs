@@ -4,6 +4,43 @@ use crate::pages::blogs::Blogs;
 use crate::pages::home::Home;
 use dioxus::prelude::*;
 
+const ROBOTS: Asset = asset!("/assets/robots.txt");
+const SITEMAP: Asset = asset!("/assets/sitemap.xml");
+const LLMS: Asset = asset!("/assets/llms.txt");
+
+#[component]
+fn Sitemap() -> Element {
+    rsx! {
+        document::Link {
+            rel: "sitemap",
+            r#type: "application/xml",
+            title: "Sitemap",
+            href: SITEMAP,
+        }
+    }
+}
+#[component]
+fn Robots() -> Element {
+    rsx! {
+        document::Link {
+            rel: "robots",
+            r#type: "text/plain",
+            title: "Robots",
+            href: ROBOTS,
+        }
+    }
+}
+#[component]
+fn Llms() -> Element {
+    rsx! {
+        document::Link {
+            rel: "llms",
+            r#type: "text/plain",
+            title: "Llms",
+            href: LLMS,
+        }
+    }
+}
 #[derive(Clone, Routable, Debug, PartialEq, serde::Serialize, serde::Deserialize)]
 pub enum Route {
     #[route("/")]
@@ -15,6 +52,12 @@ pub enum Route {
     #[end_layout]
     #[route("/blogs")]
     Blogs {},
+    #[route("/robots.txt")]
+    Robots {},
+    #[route("/sitemap.xml")]
+    Sitemap {},
+    #[route("/llms.txt")]
+    Llms {},
     #[route("/:..route")]
     PageNotFound { route: Vec<String> },
 }
