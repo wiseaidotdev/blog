@@ -55,6 +55,8 @@ Wise AI is a research and engineering blog focused on building advanced AI syste
 - [Debunking Earth: A Fake Planet That Revolves Around The Shalom People](https://wiseai.dev/blogs/debunking-earth-a-fake-planet-that-revolves-around-the-shalom-people)
 - [A Machine Solving An Open Problem Doesn't Impress Me. A Simple Solution Terrifies Me](https://wiseai.dev/blogs/a-machine-solving-an-open-problem-doesn-t-impress-me-a-simple-solution-terrifies-me)
 - [LMM Is A Perfect AI](https://wiseai.dev/blogs/lmm-is-a-perfect-ai)
+- [I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict](https://wiseai.dev/blogs/i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict)
+- [Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!](https://wiseai.dev/blogs/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho)
 
 ## License
 

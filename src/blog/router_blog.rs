@@ -98,6 +98,12 @@ pub enum BookRoute {
     AMachineSolvingAnOpenProblemDoesnTImpressMeASimpleSolutionTerrifiesMe {},
     #[route("/lmm-is-a-perfect-ai")]
     LmmIsAPerfectAi {},
+    #[route(
+        "/i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict"
+    )]
+    IBuiltTheMostEfficientImmutableHashmapThatOutperformsPython315NativeFrozendict {},
+    #[route("/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho")]
+    DidGoogleDeleteAPostBecauseOfMyCommentThatsKindaLameTho {},
 }
 impl BookRoute {
     pub fn sections(&self) -> &'static [use_mdbook::mdbook_shared::Section] {
@@ -219,6 +225,12 @@ impl BookRoute {
                 use_mdbook::mdbook_shared::PageId(39usize)
             }
             BookRoute::LmmIsAPerfectAi {} => use_mdbook::mdbook_shared::PageId(40usize),
+            BookRoute::IBuiltTheMostEfficientImmutableHashmapThatOutperformsPython315NativeFrozendict {} => {
+                use_mdbook::mdbook_shared::PageId(41usize)
+            }
+            BookRoute::DidGoogleDeleteAPostBecauseOfMyCommentThatsKindaLameTho {} => {
+                use_mdbook::mdbook_shared::PageId(42usize)
+            }
         }
     }
 }
@@ -3318,6 +3330,176 @@ pub static LAZY_BOOK: use_mdbook::Lazy<use_mdbook::mdbook_shared::MdBook<BookRou
             BookRoute::LmmIsAPerfectAi {},
             ::use_mdbook::mdbook_shared::PageId(40usize),
         );
+        pages
+            .push((
+                41usize,
+                {
+                    ::use_mdbook::mdbook_shared::Page {
+                        title: " 42 |---| I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict |---| tech |---| i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict |---| Dec 19 2026 |---| frozndict 2.1.2 features a new PyMap architecture delegating to CPython dict with atomic caching, ~350x faster copy, ~300x faster identity equality, O(1) pre-computed hash in 13 ns. |---| assets/images/banner_post_42.webp |---| https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict.md"
+                            .to_string(),
+                        url: BookRoute::IBuiltTheMostEfficientImmutableHashmapThatOutperformsPython315NativeFrozendict {},
+                        segments: vec![],
+                        sections: vec![
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Wait, What Even Is ".to_string(),
+                                id: "wait,-what-even-is".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Caching Strategy".to_string(),
+                                id: "the-caching-strategy".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "O(1) Copy: 350x Faster Than Python dict"
+                                    .to_string(),
+                                id: "o(1)-copy:-350x-faster-than-python-dict".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "O(1) Identity Equality: 300x Faster".to_string(),
+                                id: "o(1)-identity-equality:-300x-faster".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "O(1) Pre-computed Hash: 13 Nanoseconds Forever"
+                                    .to_string(),
+                                id: "o(1)-pre-computed-hash:-13-nanoseconds-forever"
+                                    .to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Benchmark Tables".to_string(),
+                                id: "the-benchmark-tables".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Rust Micro-Benchmarks".to_string(),
+                                id: "rust-micro-benchmarks".to_string(),
+                                level: 3usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Python Benchmarks (1000 elements)".to_string(),
+                                id: "python-benchmarks-(1000-elements)".to_string(),
+                                level: 3usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Getting Started".to_string(),
+                                id: "getting-started".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Python".to_string(),
+                                id: "python".to_string(),
+                                level: 3usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Rust".to_string(),
+                                id: "rust".to_string(),
+                                level: 3usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Node.js".to_string(),
+                                id: "node.js".to_string(),
+                                level: 3usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Safety Contract".to_string(),
+                                id: "the-safety-contract".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "What's Coming".to_string(),
+                                id: "what's-coming".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Final Thoughts".to_string(),
+                                id: "final-thoughts".to_string(),
+                                level: 2usize,
+                            },
+                        ],
+                        raw: String::new(),
+                        id: ::use_mdbook::mdbook_shared::PageId(41usize),
+                    }
+                },
+            ));
+        page_id_mapping
+            .insert(
+                BookRoute::IBuiltTheMostEfficientImmutableHashmapThatOutperformsPython315NativeFrozendict {},
+                ::use_mdbook::mdbook_shared::PageId(41usize),
+            );
+        pages
+            .push((
+                42usize,
+                {
+                    ::use_mdbook::mdbook_shared::Page {
+                        title: " 43 |---| Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho! |---| tech |---| did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho |---| Dec 26 2026 |---| This post documents my experience questioning Google's SynthID watermarking technology. |---| assets/images/banner_post_43.webp |---| https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho.md"
+                            .to_string(),
+                        url: BookRoute::DidGoogleDeleteAPostBecauseOfMyCommentThatsKindaLameTho {},
+                        segments: vec![],
+                        sections: vec![
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Google Article".to_string(),
+                                id: "the-google-article".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Comment".to_string(),
+                                id: "the-comment".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "What SynthID Actually Does".to_string(),
+                                id: "what-synthid-actually-does".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "My Little Experiment".to_string(),
+                                id: "my-little-experiment".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Article Disappeared".to_string(),
+                                id: "the-article-disappeared".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Google, DEV, and Corporate Transparency"
+                                    .to_string(),
+                                id: "google,-dev,-and-corporate-transparency".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "YouTube Creators".to_string(),
+                                id: "youtube-creators".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "The Future".to_string(),
+                                id: "the-future".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "Conclusion".to_string(),
+                                id: "conclusion".to_string(),
+                                level: 2usize,
+                            },
+                            ::use_mdbook::mdbook_shared::Section {
+                                title: "References".to_string(),
+                                id: "references".to_string(),
+                                level: 2usize,
+                            },
+                        ],
+                        raw: String::new(),
+                        id: ::use_mdbook::mdbook_shared::PageId(42usize),
+                    }
+                },
+            ));
+        page_id_mapping.insert(
+            BookRoute::DidGoogleDeleteAPostBecauseOfMyCommentThatsKindaLameTho {},
+            ::use_mdbook::mdbook_shared::PageId(42usize),
+        );
         ::use_mdbook::mdbook_shared::MdBook {
             summary: ::use_mdbook::mdbook_shared::Summary {
                 title: Some("Summary".to_string()),
@@ -3701,6 +3883,24 @@ pub static LAZY_BOOK: use_mdbook::Lazy<use_mdbook::mdbook_shared::MdBook<BookRou
                         location: Some(BookRoute::LmmIsAPerfectAi {}),
                         number: Some(
                             ::use_mdbook::mdbook_shared::SectionNumber(vec![41u32]),
+                        ),
+                        nested_items: vec![],
+                    }),
+                    ::use_mdbook::mdbook_shared::SummaryItem::Link(::use_mdbook::mdbook_shared::Link {
+                        name: " 42 |---| I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict |---| tech |---| i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict |---| Dec 19 2026 |---| frozndict 2.1.2 features a new PyMap architecture delegating to CPython dict with atomic caching, ~350x faster copy, ~300x faster identity equality, O(1) pre-computed hash in 13 ns. |---| assets/images/banner_post_42.webp |---| https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict.md"
+                            .to_string(),
+                        location: Some(BookRoute::IBuiltTheMostEfficientImmutableHashmapThatOutperformsPython315NativeFrozendict {}),
+                        number: Some(
+                            ::use_mdbook::mdbook_shared::SectionNumber(vec![42u32]),
+                        ),
+                        nested_items: vec![],
+                    }),
+                    ::use_mdbook::mdbook_shared::SummaryItem::Link(::use_mdbook::mdbook_shared::Link {
+                        name: " 43 |---| Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho! |---| tech |---| did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho |---| Dec 26 2026 |---| This post documents my experience questioning Google's SynthID watermarking technology. |---| assets/images/banner_post_43.webp |---| https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj |---| https://github.com/wiseaidotdev/blog/blob/main/docs/blog/src/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho.md"
+                            .to_string(),
+                        location: Some(BookRoute::DidGoogleDeleteAPostBecauseOfMyCommentThatsKindaLameTho {}),
+                        number: Some(
+                            ::use_mdbook::mdbook_shared::SectionNumber(vec![43u32]),
                         ),
                         nested_items: vec![],
                     }),
@@ -20748,6 +20948,1234 @@ pub fn LmmIsAPerfectAi() -> dioxus::prelude::Element {
         }
     }
 }
+#[component(no_case_check)]
+pub fn IBuiltTheMostEfficientImmutableHashmapThatOutperformsPython315NativeFrozendict(
+) -> dioxus::prelude::Element {
+    use dioxus::prelude::*;
+    rsx! {
+        blockquote {
+            p { "Hello 👋!" }
+        }
+        p {
+            "So there I was, staring at Python 3.15's brand new native "
+            a { href: "https://docs.python.org/3/builtins/stdtypes.html#frozendict",
+                code { "frozendict" }
+            }
+            ", feeling that specific special emotion that only a data structure enthusiast can feel when they see a C extension that's "
+            em { "almost" }
+            " perfect but still has construction time measured in microseconds instead of nanoseconds."
+        }
+        p {
+            "I sat there in silence. Then I did what any rational developer would do: "
+            a { href: "https://dev.to/wiseai/frozendict-state-of-the-art-immutable-hashmap-for-python-and-node-js-284o",
+                "I rewrote it"
+            }
+            ". In Rust. With a completely new architecture. With Python bindings that delegate to CPython. With Node.js bindings. With caching strategies."
+        }
+        p {
+            "The result? "
+            a { href: "https://github.com/wiseaidev/frozndict",
+                code { "frozndict" }
+            }
+            " 2.2.0: a state of the art immutable hashmap that outperforms Python 3.15's native frozendict at its own game."
+        }
+        blockquote {
+            p {
+                strong {
+                    "Now 350x faster on copy, 300x faster on identity equality, with O(1) pre-computed hashing."
+                }
+            }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/yt0faladug2nig2psjiz.jpeg",
+                alt: "mutate",
+                title: "",
+            }
+        }
+        h2 { id: "wait-what-even-is",
+            a { href: "#wait-what-even-is", class: "header", "Wait, What Even Is " }
+            code { "frozndict" }
+            " Now?"
+        }
+        p {
+            "Glad you asked.  "
+            code { "frozndict" }
+            " 2.2.0 represents a complete architectural reimagining. The old version used a custom Rust FrozenMap with a sorted lookup table. The new version? It wraps CPython's own  "
+            code { "PyDict" }
+            " and delegates all operations to it for full Python compatibility, then adds caching layers so fast they'd make a race car jealous."
+        }
+        p { "Here's the new architecture:" }
+        CodeBlock {
+            contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">FrozenDict\n</span><span style=\"color:#f8f8f2;\">  └── Arc&lt;PyMap&gt;                          ← shared ownership, O(</span><span style=\"color:#ff80f4;\">1</span><span style=\"color:#f8f8f2;\">) clone\n</span><span style=\"color:#f8f8f2;\">        ├── dict: Py&lt;PyDict&gt;               ← CPython dict, full Python semantics\n</span><span style=\"color:#f8f8f2;\">        ├── len: </span><span style=\"font-style:italic;color:#66d9ef;\">usize</span><span style=\"color:#f8f8f2;\">                     ← cached length\n</span><span style=\"color:#f8f8f2;\">        ├── hash: AtomicIsize             ← atomic hash cache\n</span><span style=\"color:#f8f8f2;\">        ├── lookup: OnceLock&lt;(Py&lt;PyString&gt;, Obj)&gt;  ← single</span><span style=\"color:#f92672;\">-</span><span style=\"color:#f8f8f2;\">entry string cache\n</span><span style=\"color:#f8f8f2;\">        ├── cached_keys: OnceLock&lt;Py&lt;PyTuple&gt;&gt;  ← lazy, shared across views\n</span><span style=\"color:#f8f8f2;\">        ├── cached_values: OnceLock&lt;Py&lt;PyTuple&gt;&gt;\n</span><span style=\"color:#f8f8f2;\">        ├── cached_items: OnceLock&lt;Py&lt;PyTuple&gt;&gt;\n</span><span style=\"color:#f8f8f2;\">        └── identity_sequence: OnceLock&lt;Vec&lt;</span><span style=\"font-style:italic;color:#66d9ef;\">usize</span><span style=\"color:#f8f8f2;\">&gt;&gt;  ← cached pointer IDs</span></pre>\n",
+        }
+        p {
+            "The key insight: "
+            strong { "delegate to CPython for correctness, cache for performance" }
+            ". All Python semantics (hash behavior, equality, subclass handling, string comparison) are handled by CPython's dict. All the hot paths are cached."
+        }
+        h2 { id: "the-caching-strategy",
+            a { href: "#the-caching-strategy", class: "header", "The Caching Strategy" }
+        }
+        p {
+            "Here's where things get interesting. The new  "
+            code { "PyMap" }
+            " has four layers of caching:"
+        }
+        ol {
+            li {
+                strong { "Hash cache" }
+                ": An "
+                code { "AtomicIsize" }
+                " that stores the computed hash once. Subsequent "
+                code { "hash()" }
+                " calls return the cached value in "
+            }
+            li {
+                strong { "Tuple caches" }
+                ": "
+                code { "OnceLock" }
+                "-cached tuples for "
+                code { "keys()" }
+                ", "
+                code { "values()" }
+                ", and "
+                code { "items()" }
+                " views. Created once, shared across all views."
+            }
+            li {
+                strong { "String lookup cache" }
+                ": A single-entry cache for repeated exact string lookups. If you look up "
+                code { "\"my_key\"" }
+                " twice, the second time is instant."
+            }
+            li {
+                strong { "Identity sequence" }
+                ": Cached pointer sequences for fast equality checks on shared objects."
+            }
+        }
+        p {
+            "The result? You get full Python compatibility with CPython's dict, but the performance characteristics of a hand-tuned Rust data structure."
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/pu2gdd4q8jwm83zui09d.jpeg",
+                alt: "CPU: You cached everything?",
+                title: "",
+            }
+        }
+        h2 { id: "o1-copy-350x-faster-than-python-dict",
+            a {
+                href: "#o1-copy-350x-faster-than-python-dict",
+                class: "header",
+                "O(1) Copy: 350x Faster Than Python dict"
+            }
+        }
+        p {
+            "Let's talk about the headline number.  "
+            code { "copy()" }
+            " on a Python  "
+            code { "dict" }
+            " is O(n); It has to copy every key-value pair.  "
+            code { "copy()" }
+            " on  "
+            code { "frozndict" }
+            " is O(1); It clones the  "
+            code { "Arc" }
+            ", which is a single atomic increment on a reference count."
+        }
+        p { "The numbers, just like hips, don't lie:" }
+        table {
+            thead {
+                th { "Type" }
+                th { "Time (1000 entries)" }
+                th { "Time per entry" }
+            }
+            tr {
+                th { "dict" }
+                th { "9.69 µs" }
+                th { "9.69 ns" }
+            }
+            tr {
+                th { "FrozenDict" }
+                th { "26.08 ns" }
+                th { "0.03 ns" }
+            }
+            tr {
+                th { "frozendict" }
+                th { "27.59 ns" }
+                th { "0.03 ns" }
+            }
+        }
+        p {
+            strong { "frozendict is " }
+            " For a 1,000-entry dictionary, "
+            code { "dict.copy()" }
+            " takes 9.69 µs. "
+            code { "frozendict.copy()" }
+            " takes 26.08 ns. The frozendict copy finishes before the dict copy even starts."
+        }
+        p {
+            "Why does this matter? Because if you're using an immutable dict as a cache key or in a set, you're going to be copying it. A lot. And 350x faster is the difference between \"this is fine\" and \"why is my CPU pegged at 100%?\""
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/kehenbq0t9j7y0l2hbrq.jpeg",
+                alt: "sup pika",
+                title: "",
+            }
+        }
+        h2 { id: "o1-identity-equality-300x-faster",
+            a { href: "#o1-identity-equality-300x-faster", class: "header",
+                "O(1) Identity Equality: 300x Faster"
+            }
+        }
+        p {
+            "When you compare two dictionaries for equality, the naive implementation compares every key-value pair. O(n). But if they're the same object (same  "
+            code { "Arc" }
+            "), you can short-circuit in O(1) via pointer comparison."
+        }
+        p {
+            code { "frozndict" }
+            " does this:"
+        }
+        table {
+            thead {
+                th { "Type" }
+                th { "Time (1000 entries)" }
+            }
+            tr {
+                th { "dict" }
+                th { "17.7 µs" }
+            }
+            tr {
+                th { "FrozenDict" }
+                th { "37.0 ns" }
+            }
+            tr {
+                th { "frozendict" }
+                th { "17.9 µs" }
+            }
+        }
+        p {
+            "When comparing the same object,  "
+            code { "FrozenDict" }
+            " (the Rust version) is "
+            code { "frozendict" }
+            " matches dict performance because it delegates to CPython's equality check."
+        }
+        p {
+            "The use case? Caching. Memoization. If you have a cache keyed by frozendict and you're checking the cache millions of times, that 300x speedup on identity checks is real."
+        }
+        h2 { id: "o1-pre-computed-hash-13-nanoseconds-forever",
+            a {
+                href: "#o1-pre-computed-hash-13-nanoseconds-forever",
+                class: "header",
+                "O(1) Pre-computed Hash: 13 Nanoseconds Forever"
+            }
+        }
+        p {
+            "The hash of a frozendict is computed once at construction using CPython's tuple hash algorithm. The result is stored in an  "
+            code { "AtomicIsize" }
+            ". Subsequent  "
+            code { "hash()" }
+            " calls return the cached value."
+        }
+        p { "The numbers:" }
+        table {
+            thead {
+                th { "Size" }
+                th { "Hash Time" }
+            }
+            tr {
+                th { "64" }
+                th { "13.078 ns" }
+            }
+            tr {
+                th { "1024" }
+                th { "13.088 ns" }
+            }
+            tr {
+                th { "65536" }
+                th { "13.088 ns" }
+            }
+        }
+        p {
+            "13 nanoseconds. Regardless of size. Whether your dict has 64 entries or 65,536 entries,  "
+            code { "hash()" }
+            " takes "
+        }
+        p {
+            "For comparison, recomputing the hash on a 1,000-entry dict would take O(n) time. frozendict doesn't do that. It has the receipt."
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/8cvmtrpkbchgej9qs6o4.jpeg",
+                alt: "change my mind",
+                title: "",
+            }
+        }
+        h2 { id: "the-benchmark-tables",
+            a { href: "#the-benchmark-tables", class: "header", "The Benchmark Tables" }
+        }
+        p { "Let's get into the numbers." }
+        h3 { id: "rust-micro-benchmarks",
+            a { href: "#rust-micro-benchmarks", class: "header", "Rust Micro-Benchmarks" }
+        }
+        table {
+            thead {
+                th { "Benchmark" }
+                th { "Size" }
+                th { "Mean Time" }
+            }
+            tr {
+                th { "construction/4" }
+                th { "4" }
+                th { "416.04 ns" }
+            }
+            tr {
+                th { "construction/1024" }
+                th { "1024" }
+                th { "121.58 µs" }
+            }
+            tr {
+                th { "construction/65536" }
+                th { "65536" }
+                th { "14.511 ms" }
+            }
+            tr {
+                th { "lookup/hit/1024" }
+                th { "1024" }
+                th { "6.5484 ns" }
+            }
+            tr {
+                th { "iteration/keys/65536" }
+                th { "65536" }
+                th { "20.921 µs" }
+            }
+            tr {
+                th { "hash/precomputed/65536" }
+                th { "65536" }
+                th { "13.088 ns" }
+            }
+            tr {
+                th { "equality/unequal/16384" }
+                th { "16384" }
+                th { "3.2843 ns" }
+            }
+        }
+        h3 { id: "python-benchmarks-1000-elements",
+            a { href: "#python-benchmarks-1000-elements", class: "header",
+                "Python Benchmarks (1000 elements)"
+            }
+        }
+        table {
+            thead {
+                th { "Operation" }
+                th { "dict" }
+                th { "FrozenDict" }
+                th { "frozendict" }
+            }
+            tr {
+                th { "Construction" }
+                th { "9.79 µs" }
+                th { "9.83 µs" }
+                th { "9.71 µs" }
+            }
+            tr {
+                th { "Copy" }
+                th { "9.69 µs" }
+                th { "31.08 ns" }
+                th { "27.59 ns" }
+            }
+            tr {
+                th { "Equality (same object)" }
+                th { "17.7 µs" }
+                th { "37.0 ns" }
+                th { "17.9 µs" }
+            }
+            tr {
+                th { "Iteration" }
+                th { "13.7 µs" }
+                th { "10.1 µs" }
+                th { "13.7 µs" }
+            }
+            tr {
+                th { "Pickle dumps" }
+                th { "192 µs" }
+                th { "230 µs" }
+                th { "194 µs" }
+            }
+        }
+        p { "The headline results:" }
+        ul {
+            li {
+                strong { "Copy: " }
+            }
+            li {
+                strong { "Identity equality: " }
+            }
+            li {
+                strong { "Construction: Competitive with dict" }
+            }
+            li {
+                strong { "Iteration: Competitive with dict" }
+            }
+            li {
+                strong { "Pickle: Faster than C frozendict" }
+            }
+        }
+        h2 { id: "getting-started",
+            a { href: "#getting-started", class: "header", "Getting Started" }
+        }
+        p {
+            "Let's get practical. Here's how to use  "
+            code { "frozndict" }
+            " in your project right now:"
+        }
+        h3 { id: "python",
+            a { href: "#python", class: "header", "Python" }
+        }
+        p { "Start by creating a python environment:" }
+        CodeBlock { contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">python3.</span><span style=\"color:#ff80f4;\">15 </span><span style=\"color:#f92672;\">-</span><span style=\"color:#f8f8f2;\">m venv .venv</span></pre>\n" }
+        p { "Activate the python environment:" }
+        CodeBlock { contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">source .venv</span><span style=\"color:#f92672;\">/</span><span style=\"color:#f8f8f2;\">bin</span><span style=\"color:#f92672;\">/</span><span style=\"color:#f8f8f2;\">activate</span></pre>\n" }
+        p {
+            "Now it is time to install the  "
+            code { "frozndict" }
+            " dependency:"
+        }
+        CodeBlock { contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">pip install </span><span style=\"color:#f92672;\">--</span><span style=\"color:#f8f8f2;\">no</span><span style=\"color:#f92672;\">-</span><span style=\"color:#f8f8f2;\">cache frozndict</span></pre>\n" }
+        p { "Enter the python REPL:" }
+        CodeBlock { contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">python3.</span><span style=\"color:#ff80f4;\">15</span></pre>\n" }
+        p { "Now you can import and use frozndict built-in functions." }
+        CodeBlock {
+            contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> from frozndict import FrozenDict\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> fd </span><span style=\"color:#f92672;\">=</span><span style=\"color:#f8f8f2;\"> FrozenDict({{</span><span style=\"color:#ffee99;\">&quot;name&quot;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#ffee99;\">&quot;Ferris&quot;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ffee99;\">&quot;type&quot;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#ffee99;\">&quot;crab&quot;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ffee99;\">&quot;mood&quot;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#ffee99;\">&quot;frozen&quot;</span><span style=\"color:#f8f8f2;\">}})\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> fd[</span><span style=\"color:#ffee99;\">&quot;name&quot;</span><span style=\"color:#f8f8f2;\">]\n</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">Ferris</span><span style=\"color:#f92672;\">&#39;\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> fd.</span><span style=\"color:#66d9ef;\">get</span><span style=\"color:#f8f8f2;\">(</span><span style=\"color:#ffee99;\">&quot;age&quot;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ff80f4;\">0</span><span style=\"color:#f8f8f2;\">)\n</span><span style=\"color:#ff80f4;\">0\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt; </span><span style=\"color:#66d9ef;\">hash</span><span style=\"color:#f8f8f2;\">(fd)\n</span><span style=\"color:#f92672;\">-</span><span style=\"color:#ff80f4;\">4471000688619159743\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> fd.</span><span style=\"color:#66d9ef;\">copy</span><span style=\"color:#f8f8f2;\">()\n</span><span style=\"color:#f8f8f2;\">{{</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">name</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">Ferris</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#f92672;\">&#39;</span><span style=\"font-style:italic;color:#66d9ef;\">type</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">crab</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">mood</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">frozen</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">}}\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt; #</span><span style=\"color:#f8f8f2;\"> Use it </span><span style=\"color:#f92672;\">as</span><span style=\"color:#f8f8f2;\"> a dict key:\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> memo </span><span style=\"color:#f92672;\">= </span><span style=\"color:#f8f8f2;\">{{fd: </span><span style=\"color:#ffee99;\">&quot;result&quot;</span><span style=\"color:#f8f8f2;\">}}\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> memo\n</span><span style=\"color:#f8f8f2;\">{{</span><span style=\"color:#66d9ef;\">frozendict</span><span style=\"color:#f8f8f2;\">({{</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">name</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">Ferris</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#f92672;\">&#39;</span><span style=\"font-style:italic;color:#66d9ef;\">type</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">crab</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">mood</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">frozen</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">}}): </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">result</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">}}\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt; #</span><span style=\"color:#f8f8f2;\"> Use it </span><span style=\"color:#f92672;\">in</span><span style=\"color:#f8f8f2;\"> a set:\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> seen </span><span style=\"color:#f92672;\">= </span><span style=\"color:#f8f8f2;\">{{fd}}\n</span><span style=\"color:#f92672;\">&gt;&gt;&gt;</span><span style=\"color:#f8f8f2;\"> seen\n</span><span style=\"color:#f8f8f2;\">{{</span><span style=\"color:#66d9ef;\">frozendict</span><span style=\"color:#f8f8f2;\">({{</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">name</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">Ferris</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#f92672;\">&#39;</span><span style=\"font-style:italic;color:#66d9ef;\">type</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">crab</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">mood</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">: </span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">frozen</span><span style=\"color:#f92672;\">&#39;</span><span style=\"color:#f8f8f2;\">}})}}</span></pre>\n",
+        }
+        h3 { id: "rust",
+            a { href: "#rust", class: "header", "Rust" }
+        }
+        CodeBlock { contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">[dependencies]\n</span><span style=\"color:#f8f8f2;\">frozendict </span><span style=\"color:#f92672;\">= </span><span style=\"color:#ffee99;\">&quot;2.3.0&quot;</span></pre>\n" }
+        CodeBlock {
+            contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f92672;\">use </span><span style=\"color:#f8f8f2;\">frozendict::frozen_map::FrozenMap;\n</span><span style=\"color:#f8f8f2;\">\n</span><span style=\"font-style:italic;color:#66d9ef;\">fn </span><span style=\"color:#a6e22e;\">main</span><span style=\"color:#f8f8f2;\">() {{\n</span><span style=\"color:#f8f8f2;\">    </span><span style=\"font-style:italic;color:#66d9ef;\">let</span><span style=\"color:#f8f8f2;\"> map: FrozenMap&lt;</span><span style=\"color:#f92672;\">&amp;</span><span style=\"font-style:italic;color:#66d9ef;\">str</span><span style=\"color:#f8f8f2;\">, </span><span style=\"font-style:italic;color:#66d9ef;\">i32</span><span style=\"color:#f8f8f2;\">&gt; </span><span style=\"color:#f92672;\">= </span><span style=\"color:#f8f8f2;\">FrozenMap::new([(</span><span style=\"color:#ffee99;\">&quot;a&quot;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ff80f4;\">1</span><span style=\"color:#f8f8f2;\">), (</span><span style=\"color:#ffee99;\">&quot;b&quot;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ff80f4;\">2</span><span style=\"color:#f8f8f2;\">)]);\n</span><span style=\"color:#f8f8f2;\">    assert_eq!(map[</span><span style=\"color:#ffee99;\">&quot;a&quot;</span><span style=\"color:#f8f8f2;\">], </span><span style=\"color:#ff80f4;\">1</span><span style=\"color:#f8f8f2;\">);\n</span><span style=\"color:#f8f8f2;\">    assert_eq!(map.</span><span style=\"color:#66d9ef;\">len</span><span style=\"color:#f8f8f2;\">(), </span><span style=\"color:#ff80f4;\">2</span><span style=\"color:#f8f8f2;\">);\n</span><span style=\"color:#f8f8f2;\">\n</span><span style=\"color:#f8f8f2;\">    </span><span style=\"font-style:italic;color:#66d9ef;\">let</span><span style=\"color:#f8f8f2;\"> updated </span><span style=\"color:#f92672;\">=</span><span style=\"color:#f8f8f2;\"> map.</span><span style=\"color:#66d9ef;\">with</span><span style=\"color:#f8f8f2;\">(</span><span style=\"color:#ffee99;\">&quot;c&quot;</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ff80f4;\">3</span><span style=\"color:#f8f8f2;\">);\n</span><span style=\"color:#f8f8f2;\">    assert_eq!(updated.</span><span style=\"color:#66d9ef;\">len</span><span style=\"color:#f8f8f2;\">(), </span><span style=\"color:#ff80f4;\">3</span><span style=\"color:#f8f8f2;\">);\n</span><span style=\"color:#f8f8f2;\">}}</span></pre>\n",
+        }
+        h3 { id: "nodejs",
+            a { href: "#nodejs", class: "header", "Node.js" }
+        }
+        CodeBlock { contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"color:#f8f8f2;\">npm install frozendict</span></pre>\n" }
+        CodeBlock {
+            contents: "<pre style=\"background-color:#0d0d0d;\">\n<span style=\"font-style:italic;color:#66d9ef;\">const </span><span style=\"color:#f8f8f2;\">{{ frozenDict, FrozenDict }} </span><span style=\"color:#f92672;\">= </span><span style=\"color:#66d9ef;\">require</span><span style=\"color:#f8f8f2;\">(</span><span style=\"color:#ffee99;\">&quot;frozendict&quot;</span><span style=\"color:#f8f8f2;\">);\n</span><span style=\"color:#f8f8f2;\">\n</span><span style=\"font-style:italic;color:#66d9ef;\">const</span><span style=\"color:#f8f8f2;\"> d </span><span style=\"color:#f92672;\">=</span><span style=\"color:#f8f8f2;\"> frozenDict({{ a: </span><span style=\"color:#ff80f4;\">1</span><span style=\"color:#f8f8f2;\">, b: </span><span style=\"color:#ffee99;\">&quot;hello&quot;</span><span style=\"color:#f8f8f2;\">, c: [</span><span style=\"color:#ff80f4;\">1</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ff80f4;\">2</span><span style=\"color:#f8f8f2;\">, </span><span style=\"color:#ff80f4;\">3</span><span style=\"color:#f8f8f2;\">] }});\n</span><span style=\"color:#f8f8f2;\">console.</span><span style=\"color:#66d9ef;\">log</span><span style=\"color:#f8f8f2;\">(d.</span><span style=\"color:#66d9ef;\">get</span><span style=\"color:#f8f8f2;\">(</span><span style=\"color:#ffee99;\">&quot;a&quot;</span><span style=\"color:#f8f8f2;\">)); </span><span style=\"color:#8c8c8c;\">// 1\n</span><span style=\"color:#f8f8f2;\">console.</span><span style=\"color:#66d9ef;\">log</span><span style=\"color:#f8f8f2;\">(d.size); </span><span style=\"color:#8c8c8c;\">// 3\n</span><span style=\"color:#f8f8f2;\">console.</span><span style=\"color:#66d9ef;\">log</span><span style=\"color:#f8f8f2;\">(d.</span><span style=\"color:#66d9ef;\">has</span><span style=\"color:#f8f8f2;\">(</span><span style=\"color:#ffee99;\">&quot;z&quot;</span><span style=\"color:#f8f8f2;\">)); </span><span style=\"color:#8c8c8c;\">// false\n</span><span style=\"color:#f8f8f2;\">\n</span><span style=\"font-style:italic;color:#66d9ef;\">const</span><span style=\"color:#f8f8f2;\"> d2 </span><span style=\"color:#f92672;\">=</span><span style=\"color:#f8f8f2;\"> d.</span><span style=\"color:#66d9ef;\">merge</span><span style=\"color:#f8f8f2;\">({{ d: </span><span style=\"color:#ff80f4;\">true </span><span style=\"color:#f8f8f2;\">}});\n</span><span style=\"color:#f8f8f2;\">console.</span><span style=\"color:#66d9ef;\">log</span><span style=\"color:#f8f8f2;\">(d2.size); </span><span style=\"color:#8c8c8c;\">// 4</span></pre>\n",
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/0xgzzf0dg7dn5oul1b27.jpeg",
+                alt: "Take My Money",
+                title: "",
+            }
+        }
+        h2 { id: "the-safety-contract",
+            a { href: "#the-safety-contract", class: "header", "The Safety Contract" }
+        }
+        p {
+            a { href: "https://crates.io/crates/frozendict",
+                code { "frozendict" }
+            }
+            " enforces "
+            code { "#![forbid(unsafe_code)]" }
+            " in all Rust modules except the Node.js FFI layer, which requires "
+            code { "unsafe" }
+            " for napi-rs interop, and low level implementations for some of the python bindings. Every other byte of the implementation is safe Rust. The compiler will literally "
+            em { "reject" }
+            " any future "
+            code { "unsafe" }
+            " introduced into the safe portions."
+        }
+        h2 { id: "whats-coming",
+            a { href: "#whats-coming", class: "header", "What's Coming" }
+        }
+        p {
+            code { "frozendict" }
+            " 2.2.0 is out the door, but the roadmap is full:"
+        }
+        ul {
+            li {
+                strong { "WASM target" }
+                ": Compile the core to "
+                code { "wasm32-unknown-unknown" }
+                " for browser-side immutable hashmaps."
+            }
+            li {
+                strong { "More cache optimizations" }
+                ": Explore multi-entry string lookup cache for hot workloads."
+            }
+            li {
+                strong { "Functional operations" }
+                ": Better integration with "
+                code { "merge" }
+                ", "
+                code { "union" }
+                ", "
+                code { "intersection" }
+                ", "
+                code { "difference" }
+                "."
+            }
+        }
+        h2 { id: "final-thoughts",
+            a { href: "#final-thoughts", class: "header", "Final Thoughts" }
+        }
+        p {
+            "Look. At the end of the day,  "
+            code { "frozendict" }
+            " does one thing: it gives Python a dictionary that is genuinely, provably, irreversibly frozen. Not \"sort of frozen if you don't try to break it\". Frozen at the hardware level, where the Rust borrow checker watches over your entries like a disapproving parent at a teen party."
+        }
+        p {
+            "It's insertion-ordered. It's hashable. It's "
+            strong { "~350x faster on copy" }
+            " than dict. It's "
+            strong { "~300x faster on identity equality" }
+            ". Its hash is "
+            strong { "O(1)" }
+            " pre-computed and cached in 13 ns. It has views with set algebra. It subclasses correctly. Its mutation guards are polite but firm."
+        }
+        p {
+            "Star "
+            a { href: "https://github.com/wiseaidev/frozndict", "the repo" }
+            ", try the "
+            a { href: "https://pypi.org/project/frozndict", "Python package" }
+            ", install the "
+            a { href: "https://www.npmjs.com/package/frozendict", "npm package" }
+            ", or just read the "
+            a { href: "https://docs.rs/frozendict", "docs" }
+            ". All paths lead to faster dictionaries and a slightly more healthy relationship with your cache keys."
+        }
+        p {
+            "This has been a public service announcement from a developer who really, "
+            em { "really" }
+            " did not want to wait 9.69 microseconds for a dictionary copy."
+        }
+        p {
+            "Till next time: "
+            em { "Stay frozen 🧊. Stay fast. Don't mutate 🦀." }
+        }
+    }
+}
+#[component(no_case_check)]
+pub fn DidGoogleDeleteAPostBecauseOfMyCommentThatsKindaLameTho() -> dioxus::prelude::Element {
+    use dioxus::prelude::*;
+    rsx! {
+        p { "Hey everyone 👋," }
+        p {
+            "Today's post is a little different, but it still falls into the category of my ongoing research into how LLMs are changing the internet, how technological power is increasingly concentrated in the hands of a small number of companies, and how difficult it has become for independent developers to challenge the ideas those companies promote."
+        }
+        p {
+            "I have always believed that the internet was supposed to be an open, collaborative space where people could exchange ideas, publish experiments, question technical claims, and learn from one another. It was never supposed to be a place where the biggest companies get to define what is technically correct while everyone else quietly accepts whatever they publish."
+        }
+        p {
+            "In my previous posts, I discussed how LLMs have access to enormous amounts of knowledge and tools, how technology companies concentrate power, and how independent developers struggle to participate in an industry that increasingly revolves around a few major players. Today's story is a continuation of those arguments, although this time I am talking about something that happened to me personally."
+        }
+        p {
+            "I commented on a Google AI publication about SynthID, Google's technology for watermarking AI-generated content. I raised some technical questions, discussed the weaknesses I had encountered while experimenting with text rewriting, and included a link to a little tool I had developed myself."
+        }
+        p { "Then I noticed that I could no longer reliably access the original publication." }
+        p {
+            "Coincidence? I honestly do not know. But the experience left me with questions, and thankfully, I found something that allowed me to preserve a copy of the original material."
+        }
+        p { "Let's talk about it." }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/sm6odf3j9ng6gj3srj4s.gif",
+                alt: "Lemme cook",
+                title: "",
+            }
+        }
+        h2 { id: "the-google-article",
+            a { href: "#the-google-article", class: "header", "The Google Article" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/3gzpsnijmgc0jr3prj9a.jpeg",
+                alt: "Distracted Boyfriend",
+                title: "",
+            }
+        }
+        p {
+            "On December 17, 2026, Google AI published an article on DEV Community titled "
+            a { href: "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+                "How SynthID hides a watermark in AI text (and why it skips code)"
+            }
+            ". The article credits Tilde A. Thurium, writing for Google AI, and provides a technical introduction to how SynthID Text works "
+            a { href: "#ref-4", "(4)" }
+            ". Unlike some corporate blog posts that spend most of their time advertising a product, this one actually includes a practical demonstration, which is something I appreciate."
+        }
+        p {
+            "The article explains how SynthID introduces a statistical signal into generated text by influencing the token-selection process. It also discusses why text presents a different engineering problem from images and other multimedia formats, since changing a word can affect the meaning of an entire sentence. The associated video, "
+            a { href: "https://www.youtube.com/watch?v=JG828EQl9gg",
+                "How we ACTUALLY detect if something is AI (SynthID explained)"
+            }
+            ", was published by Google Cloud Tech and features Smitha Kolan and Tilde Thurium."
+        }
+        p {
+            "I read the material and decided to leave a comment because I believed several aspects deserved further discussion. My main concern was the reliability of identifying AI-generated content after somebody modifies the original output. I had already experimented with text rewriting through "
+            a { href: "https://cum.wiseai.dev", "a smol tool" }
+            " I created, and I thought that sharing my experience would contribute something useful to the discussion."
+        }
+        p {
+            "I was not asking Google for a job, recognition, or special treatment. I was simply participating in a technical discussion about a technology that affects developers, researchers, and practically everybody who publishes material on the internet."
+        }
+        p { "I thought that was the entire point of a developer community." }
+        h2 { id: "the-comment",
+            a { href: "#the-comment", class: "header", "The Comment" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/dv1fab8onpeobe2m52qe.jpeg",
+                alt: "Change My Mind",
+                title: "",
+            }
+        }
+        p {
+            "Here is my original comment, reproduced as I wrote it. I have deliberately kept its wording intact, including my original technical claims, because this post documents what I actually said rather than replacing it with a rewritten version after the fact."
+        }
+        blockquote {
+            p {
+                "Awesome breakdown of how SynthID works in multimedia content. Thanks for sharing. However, in my experience, SynthID is a waste of time and compute. Let me explain!"
+            }
+            p {
+                img {
+                    src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/bgk2mwkf6d9emmmj6a9n.jpeg",
+                    alt: "Image description",
+                    title: "",
+                }
+            }
+            p {
+                "Let us begin with text. As Tilde explained, AI-generated text can be easily identified using the examples shown in the screenshot below."
+            }
+            p {
+                img {
+                    src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/id2kikskw0rcd9ctfm9r.png",
+                    alt: "Image description",
+                    title: "",
+                }
+            }
+            p {
+                "But some people use the em dash daily; the same goes for emojis. As for 2 and 3, humans can write this way too. So we can't generalize and judge text as AI-generated based on these rules. For example, take the following text written entirely by me: \"Before going to the gym, I would love to take a cold shower, prepare my coffee, and meditate for about ten minutes\"."
+            }
+            p {
+                img {
+                    src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/lsq51hoc7e0hy0btfs1m.png",
+                    alt: "Image description",
+                    title: "",
+                }
+            }
+            p {
+                "As you may have expected, it has been flagged as AI-generated text. However, in actuality, it was 100% written by me. So, we can't conclude from this pattern whether it was AI-generated. The detector should be much more sophisticated and not govern only these simple templates."
+            }
+            p {
+                "Also, the model can easily break these rules if the prompt instructs it to bypass AI-generated content flags, so the LLM will never generate such paragraphs. In this case, the LLM will generate content that sounds human and will be flagged as human-written content."
+            }
+            p { "Now, let's move on to the probability/statistics side of things." }
+            table {
+                thead {
+                    th {}
+                    th {}
+                }
+                tr {
+                    th {
+                        img {
+                            src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/l1uraqs7wr2dfuekuzo1.png",
+                            alt: "Image description",
+                            title: "",
+                        }
+                    }
+                    th {
+                        img {
+                            src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/9g2p5vnncfhe7p8fq2p0.png",
+                            alt: "Image description",
+                            title: "",
+                        }
+                    }
+                }
+            }
+            p {
+                "This is an easy one to break too. We need to break the secret key/probability using synonyms. For example, using "
+                a { href: "https://cum.wiseai.dev", "my lil tool" }
+                " that I created a while ago, we can break the probability distribution by replacing most words with synonyms, as shown in the demo below."
+            }
+            p {
+                img {
+                    src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/cj4xwbdaqs77j5dgn05u.gif",
+                    alt: "Image description",
+                    title: "",
+                }
+            }
+            p {
+                "At this point, we can conclude that adding a synthid is just a waste of compute. You are just instructing the model to do more work to generate the content."
+            }
+            p {
+                "Since you are Google, a multi-trillion-dollar company, I am expecting some advanced one-way function that can't be easily broken by a dev like me, like some form of quantum-resistant synthID that can't be broken. Looking forward to some advanced synthID from Google! You can do this!"
+            }
+            p {
+                "Now, regarding code, we can actually add a synthID to naming conventions, for example, function names, function parameter names, variable names, and so forth. This way, we can tell from the code which AI model generated the code."
+            }
+            p {
+                "Likewise, we can argue about other multimedia formats like images: add random noise to break the pattern and tweak the pixels, and do the same for videos and other forms of content."
+            }
+            p {
+                "That noted; as a human, I don't care whether a human or a toaster wrote the text. What I care about is the arguments and facts presented in the generated text. Are these facts accurate, or are they hullucinated/fabricated fake news, regardless of who wrote it? This way, we shift our focus to what is useful regardless of the method"
+            }
+            p {
+                "Looking forward to a quantum-resistant synthid that can't be broken at all! I trust you! You can do this!"
+            }
+            p { "Till next time!" }
+        }
+        p {
+            "Looking back, I would phrase a few of the technical statements differently today, particularly the claim about breaking the secret key. Rewriting a passage and weakening its watermark score does not demonstrate that somebody has recovered the private key. Those are different things, and I will explain that distinction below."
+        }
+        p {
+            "But I stand by the central question I wanted to raise: how reliable is a watermark when the text undergoes ordinary modifications?"
+        }
+        p { "That is a perfectly reasonable engineering question." }
+        h2 { id: "what-synthid-actually-does",
+            a { href: "#what-synthid-actually-does", class: "header", "What SynthID Actually Does" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/gzogxh9i3eaz74loxuum.jpeg",
+                alt: "Expanding Brain",
+                title: "",
+            }
+        }
+        p {
+            "Before discussing the disappearance of the article, I want to clarify the underlying technology because there is an important historical distinction that often gets overlooked."
+        }
+        p {
+            "Google DeepMind originally announced SynthID on August 29, 2023, through its article "
+            a { href: "https://deepmind.google/blog/identifying-ai-generated-images-with-synthid/",
+                "Identifying AI-generated images with SynthID"
+            }
+            ". The original implementation focused on images generated using Imagen, embedding an imperceptible watermark directly into image pixels. SynthID Text came later, on October 23, 2024, with the publication of the research paper "
+            a { href: "https://web.archive.org/web/20241127170659/https://www.nature.com/articles/s41586-024-08025-4",
+                "Scalable watermarking for identifying large language model outputs"
+            }
+            " in "
+            em { "Nature" }
+            " "
+            a { href: "#ref-1", "(1)" }
+            " "
+            a { href: "#ref-2", "(2)" }
+            "."
+        }
+        p {
+            "The text implementation works differently from image watermarking. An LLM generates a sequence of tokens, assigning probabilities to the possible next tokens at every generation step. SynthID Text influences that selection process using a secret configuration to create a statistical pattern that a compatible detector can subsequently identify "
+            a { href: "#ref-2", "(2)" }
+            " "
+            a { href: "#ref-3", "(3)" }
+            "."
+        }
+        p {
+            "Think about the distinction for a moment. The system does not need to insert an obvious identifying character into the generated paragraph, nor does it need to attach a conventional metadata field to every sentence. The watermark exists in the statistical properties of the generated sequence itself."
+        }
+        p {
+            "This is an interesting engineering approach, and I do not deny the research effort behind it. In fact, the original paper provides a fairly detailed account of the mechanism, its evaluation, and its limitations. I would much rather criticize the actual implementation than attack an inaccurate description of how it works."
+        }
+        p {
+            "There is one distinction that deserves particular attention: SynthID Text is not a universal AI-writing detector. It looks for a watermark from a compatible generation system that actually applied that watermark. When another model generates text without using SynthID, the detector has no SynthID signal to identify."
+        }
+        p {
+            "This means that an absent watermark cannot establish human authorship. A positive result can provide evidence of a particular watermarking process, but a negative result does not prove that a human wrote the passage "
+            a { href: "#ref-2", "(2)" }
+            " "
+            a { href: "#ref-3", "(3)" }
+            "."
+        }
+        p {
+            "That alone should make us more careful about how we use AI detection systems in publishing, hiring, education, and other situations where a false accusation can have serious consequences."
+        }
+        h2 { id: "my-little-experiment",
+            a { href: "#my-little-experiment", class: "header", "My Little Experiment" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/qg058xgdqgidnyprflj5.jpeg",
+                alt: "Gru's Plan",
+                title: "",
+            }
+        }
+        p { "This is the part that originally caught my attention." }
+        p {
+            "I created "
+            a { href: "https://cum.wiseai.dev",
+                "CUM: Claude Unmarking Machine - my lil text rewriting tool"
+            }
+            " to experiment with modifying text and examining how different transformations affect its statistical properties. The project also has public documentation and a "
+            a { href: "https://github.com/wiseaidotdev/cum", "GitHub repository" }
+            ". It is a small independent project, and I am not pretending that it replaces a full research laboratory or provides access to Google's private production infrastructure."
+        }
+        p {
+            "The idea behind the statistical experiment is relatively straightforward. If a watermark depends on statistical properties of the generated token sequence, modifying that sequence can change the evidence available to the detector. The question then becomes how much modification is required before the detector loses confidence, and whether the resulting text still preserves its original meaning."
+        }
+        p {
+            "Google's own DEV article includes a section called \"Try to break it\". The demonstration generates watermarked and unwatermarked samples, calculates their scores, and then replaces randomly selected words with other words from the original passage. In one example, the watermarked passage receives a score of 0.651, while the unwatermarked passage receives 0.499. The experiment then examines how the score changes as more of the text gets modified "
+            a { href: "#ref-4", "(4)" }
+            "."
+        }
+        p {
+            "I find that particularly interesting because Google is demonstrating the same general weakness I wanted to discuss: the statistical signal depends on the text that survives the transformation."
+        }
+        p {
+            "There is an important qualification, though. The demonstration uses random word replacement, not necessarily meaning-preserving synonym substitution. Also, the scores represent a particular experimental configuration rather than universal accuracy measurements for every Google detector. A local experiment against an open-source implementation does not automatically prove that Google's private production detector can be bypassed."
+        }
+        p {
+            "I would like to see further independent testing under realistic editorial conditions, such as paraphrasing, translation, summarization, and multiple rounds of rewriting. I would also like to see results for short passages, technical documentation, and factual answers where the model has very little freedom to change its wording."
+        }
+        p {
+            "The original research itself acknowledges that thorough rewriting and LLM paraphrasing can weaken watermark detection. The Hugging Face implementation documentation makes a similar point, while also explaining that smaller modifications may leave enough of the watermark intact for detection "
+            a { href: "#ref-2", "(2)" }
+            " "
+            a { href: "#ref-3", "(3)" }
+            "."
+        }
+        p {
+            "So the issue is not that every synonym replacement defeats SynthID. The issue is that the detector's confidence depends on the transformations that the text undergoes."
+        }
+        p { "That is something worth investigating." }
+        p {
+            "One other correction to my original comment: the Nature paper reports minimal latency overhead in its evaluated configurations, rather than the significant computational waste I suggested. For example, one reported Gemma 7B-IT experiment increased generation latency from 15.527 to 15.615 milliseconds per token "
+            a { href: "#ref-2", "(2)" }
+            ". That does not support my categorical claim that SynthID wastes substantial compute. The more defensible criticism concerns robustness and the interpretation of detection results."
+        }
+        h2 { id: "the-article-disappeared",
+            a { href: "#the-article-disappeared", class: "header", "The Article Disappeared" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/q82ykm605sr470lloer8.jpeg",
+                alt: "Success Kid",
+                title: "",
+            }
+        }
+        p { "Now we arrive at the part that made this whole experience rather strange." }
+        p {
+            "After leaving my comment, I noticed that I could no longer reliably access the original DEV article through its usual URL. The publication I am referring to is:"
+        }
+        p {
+            a { href: "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+                "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
+            }
+        }
+        p {
+            "Fortunately, I have a Wayback Machine link to a snapshot dated December 20, 2026 "
+            a { href: "#ref-5", "(5)" }
+            "."
+        }
+        p {
+            a { href: "https://web.archive.org/web/20261220020805/https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+                strong { "Read the archived Google AI article on the Wayback Machine" }
+            }
+        }
+        p { "Good thing we have the Wayback Machine 🙏!" }
+        p {
+            "This is one of the reasons I appreciate internet archiving projects. Websites change, documentation disappears, companies reorganize their publications, and sometimes resources that people previously relied on become difficult to find. Without independent archives, you may have to depend entirely on whatever material the original publisher chooses to keep accessible."
+        }
+        p {
+            "The snapshot gives you a historical route to the article, including its original title and technical discussion. I want people to be able to examine the material themselves rather than depend on my description of what it contained."
+        }
+        p {
+            "Now, I want to be precise about what I observed. I could not reliably retrieve the live DEV page during my checks, and the archive provides a dated copy. That does not independently identify who initiated any removal, nor does it establish why the live page became inaccessible. Search engines can also retain publication records after a page changes, so an indexed result alone does not settle the current publication status."
+        }
+        p {
+            "The video deserves a separate explanation too. It was published by Google Cloud Tech on YouTube, not hosted by DEV as an independently published video file. The DEV article and the YouTube video therefore belong to different publishing environments, even though the article refers to the video."
+        }
+        p {
+            "What makes the timing suspicious to me is that I had just raised questions about the technical material and then encountered difficulties accessing the publication. I would genuinely like an explanation. But I cannot prove that my comment caused anything, and I will not present that assumption as an established fact."
+        }
+        p { "I would rather have the people responsible explain what happened." }
+        h2 { id: "google-dev-and-corporate-transparency",
+            a {
+                href: "#google-dev-and-corporate-transparency",
+                class: "header",
+                "Google, DEV, and Corporate Transparency"
+            }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/anngdy0t1u7y1fhopm2q.jpeg",
+                alt: "This Is Fine",
+                title: "",
+            }
+        }
+        p {
+            "There is another detail I found while researching this incident that deserves to be included."
+        }
+        p {
+            "DEV Community is built on Forem, an open-source community platform. It is not simply another Google-owned website. However, saying that DEV has no relationship with Google would also be inaccurate."
+        }
+        p {
+            "On June 3, 2025, lord "
+            a { href: "https://dev.to/ben", "@ben" }
+            ", alongside Peter Kim Frank and Jess Lee, published "
+            a { href: "https://dev.to/devteam/exciting-community-news-were-partnering-with-google-ai-55c4",
+                "Exciting Community News: We're Partnering with Google AI!"
+            }
+            ". The announcement identified Google AI as DEV's official AI model and platform partner. It described plans involving developer education, Gemini learning tracks, community initiatives, and potential AI-powered functionality within the Forem platform, including content discovery and spam-related functionality "
+            a { href: "#ref-16", "(16)" }
+            " "
+            a { href: "#ref-17", "(17)" }
+            "."
+        }
+        p {
+            "I find this relationship relevant because DEV is a place where developers discuss and challenge the work of technology companies, while Google AI also has a formal partnership with the platform. That relationship deserves transparency, particularly when discussions involve content published by Google's own contributors."
+        }
+        p {
+            "To be clear, this partnership does not establish that Google owns DEV, controls its moderation decisions, or requested that anybody remove my publication or comment. I have no evidence establishing any such involvement. But I think you should know that this partnership exists rather than discussing DEV and Google as though there were no institutional relationship between them."
+        }
+        p { "Google also has a history that deserves public investigation." }
+        p {
+            "The famous \"Don't Be Evil\" phrase became closely associated with the company for many years. In May 2018, Justin Duino reported for 9to5 Google that the company had substantially removed references to the phrase from its code of conduct, leaving one reference near the end. It was a small wording change, but it attracted public attention because the slogan had become such a recognizable part of Google's identity."
+        }
+        p {
+            "Project Maven provides another documented example. In June 2018, Reuters reported that Google planned not to renew a military subcontract involving the analysis of aerial drone imagery after employee opposition. The report cited people familiar with the matter and described a petition signed by thousands of employees. Google declined to comment on the report at that time "
+            a { href: "#ref-14", "(14)" }
+            " "
+            a { href: "#ref-15", "(15)" }
+            "."
+        }
+        p {
+            "I am not presenting these historical events as proof that Google deliberately suppressed my comment. That would be an unreasonable conclusion. I am saying that large technology companies should remain accountable for their decisions, especially when those decisions affect public discussion, research, and access to information."
+        }
+        p { "A company's reputation should never make it immune to criticism." }
+        h2 { id: "youtube-creators",
+            a { href: "#youtube-creators", class: "header", "YouTube Creators" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/yls4xk72bf11jhbxkxv9.jpeg",
+                alt: "Waiting Skeleton",
+                title: "",
+            }
+        }
+        p {
+            "My concern about this issue goes beyond one DEV article. Independent creators have been reporting disputes with YouTube's monetization and moderation systems for years, and there are documented examples worth discussing."
+        }
+        p {
+            "On September 1, 2016, the Daily Dot published "
+            a { href: "https://dailydot.com/youtube-creators-monetization-guidelines",
+                "Creators call out YouTube for demonetizing videos"
+            }
+            ". The article covered concerns raised by Philip DeFranco after one of his videos received a demonetization decision related to strong language. It also discussed Chris Ray Gun's criticism of YouTube's guidelines and included an example from MrRepzion, who showed an email listing videos that had lost monetization, including one about depression. The article also included YouTube's response, explaining that the company had improved notifications and the appeal process."
+        }
+        p {
+            "Another example came from MadMorph, who published "
+            a { href: "https://www.youtube.com/watch?v=WDrT78LqM6E",
+                "YouTube killed my channel (and I need your help)"
+            }
+            " on February 22, 2023. In his own account, he described losing YouTube Partner Program access under the reused-content policy and explained why he believed his gameplay, commentary, and editing should qualify as original content. His video documents his experience and frustration, although it does not independently establish that YouTube's decision was incorrect."
+        }
+        p {
+            "More recently, Mandeep Thakur Official published "
+            a { href: "https://www.youtube.com/watch?v=yn_vcyeIZYM",
+                "I Lost Everything! 😢 YouTube Demonetized Me"
+            }
+            " on August 11, 2026. The creator's description says YouTube demonetized his channel on June 23, 2026, under its Misleading Family Content policy. He also describes his attempts to obtain a clearer explanation and a review of the decision."
+        }
+        p {
+            "These accounts are personal reports, and I am not claiming that every creator was necessarily right or that every platform decision was wrong "
+            a { href: "#ref-10", "(10)" }
+            " "
+            a { href: "#ref-11", "(11)" }
+            " "
+            a { href: "#ref-12", "(12)" }
+            ". I include them because they demonstrate a recurring problem: people invest years into building an audience, only to discover that their ability to earn money depends on decisions made by a platform they do not control."
+        }
+        p {
+            "YouTube's official "
+            a { href: "https://support.google.com/youtube/answer/1311392",
+                "channel monetization policies"
+            }
+            " confirm that the company can remove monetization from an entire channel when reviewers determine that it does not meet the requirements. The reused-content policy specifically operates at channel level, and YouTube says reviewers may examine videos, channel descriptions, titles, and other information when making their decisions "
+            a { href: "#ref-13", "(13)" }
+            "."
+        }
+        p { "That is a serious business risk for anybody who relies entirely on a platform." }
+        p {
+            "Imagine spending years publishing videos, developing a brand, learning how to edit, and building an audience. Then a policy decision affects your income, and you have to navigate an appeal process controlled by the same company that made the original decision."
+        }
+        p {
+            "I do not think every such decision is censorship. Platforms have legitimate reasons to moderate content and protect advertisers. But creators also deserve clear explanations and meaningful opportunities to challenge mistakes."
+        }
+        p {
+            "The imbalance is obvious: the platform controls distribution, monetization, and the relationship with the audience, while the creator carries much of the financial risk."
+        }
+        h2 { id: "the-future",
+            a { href: "#the-future", class: "header", "The Future" }
+        }
+        p {
+            img {
+                src: "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/ewzalk3h1dsxs8oicw9c.jpeg",
+                alt: "Drake Hotline Bling",
+                title: "",
+            }
+        }
+        p {
+            "I have discussed this problem in previous posts, and I still believe that depending entirely on the internet as your main source of income is risky. It does not matter whether your business relies on Google, YouTube, another social network, or an online marketplace. You are operating under somebody else's rules, and those rules can change without considering how many years you invested in building your work."
+        }
+        p {
+            "I would rather maintain my own website, keep local copies of my publications, and build direct relationships with readers. That does not mean abandoning established platforms. It means treating them as distribution channels instead of the only place where your work exists."
+        }
+        p {
+            "This is also why internet archives matter. The Wayback Machine gives us another way to access historical versions of websites, and independent preservation makes it harder for important material to disappear without leaving any trace. I think technical publications, research demonstrations, and developer discussions deserve to remain accessible long after their original publishers move on."
+        }
+        p {
+            "There is something else I want to see from large technology companies: genuine participation in open technical discussions. If Google publishes an implementation, independent developers should be able to test it, identify weaknesses, and challenge its assumptions. Engineers should be able to respond with experiments and evidence rather than relying on corporate reputation to settle disagreements."
+        }
+        p {
+            "I do not need Google to give me credit for anything. I do not need an invitation to join its engineering team. I simply want an internet where a small developer can question a technology published by a multi-billion-dollar company without feeling that the conversation is unwelcome."
+        }
+        h2 { id: "conclusion",
+            a { href: "#conclusion", class: "header", "Conclusion" }
+        }
+        p {
+            "I started this post with a comment about SynthID, and somehow ended up discussing internet archives, corporate transparency, and the risks of depending on a handful of technology companies. Perhaps that tells us something about the internet we have built."
+        }
+        p {
+            "Regarding the DEV article, I have provided the original URL and the Wayback Machine snapshot dated December 20, 2026. You can examine the archived material yourself. I could not establish who initiated any removal or why the live publication became inaccessible, and I have no evidence proving that my comment caused it."
+        }
+        p {
+            "What I can establish is that I raised technical questions about a public technology, and the published research itself acknowledges limitations surrounding text editing and watermark detection. Those limitations deserve serious examination, regardless of which company develops the technology."
+        }
+        p {
+            "I still believe that the internet should be an open, shared, collaborative space where developers can challenge one another's ideas. I want Google to continue contributing useful research, but I also want its engineers and contributors to welcome independent examination, even when somebody discovers something uncomfortable."
+        }
+        p {
+            "And I want us to stop confusing the reputation of a company with the correctness of its technology."
+        }
+        p { "I am not against progress. I am against treating criticism as an inconvenience." }
+        p { "That's all for today." }
+        p { "Till next time 👋!" }
+        h2 { id: "references",
+            a { href: "#references", class: "header", "References" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-1\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "1." }
+            " Gowal, S. & Kohli, P., "
+            em { "Identifying AI-generated images with SynthID" }
+            ", Google DeepMind, August 29, 2023. "
+            a { href: "https://deepmind.google/blog/identifying-ai-generated-images-with-synthid/",
+                "Google DeepMind"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-2\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "2." }
+            " Dathathri, S., et al., "
+            em { "Scalable watermarking for identifying large language model outputs" }
+            ", Nature, 634, 818-823, October 23, 2024. DOI: 10.1038/s41586-024-08025-4. "
+            a { href: "https://www.nature.com/articles/s41586-024-08025-4", "Nature" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-3\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "3." }
+            " Hugging Face, "
+            em { "Introducing SynthID Text" }
+            ", October 23, 2024. Open-source implementation and technical documentation. "
+            a { href: "https://huggingface.co/blog/synthid-text", "Hugging Face" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-4\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "4." }
+            " Thurium, T. A., for Google AI, "
+            em { "How SynthID hides a watermark in AI text (and why it skips code)" }
+            ", DEV Community, December 17, 2026. "
+            a { href: "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+                "DEV Community"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-5\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "5." }
+            " Internet Archive, "
+            em { "Archived copy of the Google AI DEV article" }
+            ", December 20, 2026. "
+            a { href: "https://web.archive.org/web/20261220020805/https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+                "Wayback Machine"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-6\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "6." }
+            " Google Cloud Tech, "
+            em { "How we ACTUALLY detect if something is AI (SynthID explained)" }
+            ", December 17, 2026. Featuring Smitha Kolan and Tilde Thurium. "
+            a { href: "https://www.youtube.com/watch?v=JG828EQl9gg", "YouTube" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-7\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "7." }
+            " "
+            em { "CUM - Claude Unmarking Machine" }
+            ". My small project. "
+            a { href: "https://cum.wiseai.dev", "Project Website" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-8\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "8." }
+            " WiseAI, "
+            em { "CUM Source Repository" }
+            ". "
+            a { href: "https://github.com/wiseaidotdev/cum", "GitHub" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-9\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "9." }
+            " WiseAI, "
+            em { "CUM - Claude Unmarking Machine" }
+            ", PyPI package documentation. "
+            a { href: "https://pypi.org/project/cum-rs", "PyPI" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-10\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "10." }
+            " Daily Dot Contributor, "
+            em { "Creators call out YouTube for demonetizing videos" }
+            ", The Daily Dot, September 1, 2016. "
+            a { href: "https://dailydot.com/youtube-creators-monetization-guidelines",
+                "The Daily Dot"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-11\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "11." }
+            " MadMorph, "
+            em { "YouTube killed my channel (and I need your help)" }
+            ", February 22, 2023. "
+            a { href: "https://www.youtube.com/watch?v=WDrT78LqM6E", "YouTube" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-12\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "12." }
+            " Mandeep Thakur Official, "
+            em { "I Lost Everything! 😢 YouTube Demonetized Me" }
+            ", August 11, 2026. "
+            a { href: "https://www.youtube.com/watch?v=yn_vcyeIZYM", "YouTube" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-13\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "13." }
+            " YouTube, "
+            em { "YouTube Channel Monetization Policies" }
+            ". Official Help Center. "
+            a { href: "https://support.google.com/youtube/answer/1311392", "YouTube Help" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-14\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "14." }
+            " Duino, J., "
+            em { "'Don't be evil' removed from Google's code of conduct, except one line" }
+            ", 9to5Google, May 18, 2018. "
+            a { href: "https://9to5google.com/2018/05/18/google-removed-dont-be-evil-code-of-conduct/",
+                "9to5Google"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-15\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "15." }
+            " Dave, P. & Somerville, H., "
+            em { "Google plans not to renew military deal protested by employees" }
+            ", Reuters, June 1, 2018. "
+            a { href: "https://www.yahoo.com/news/google-plans-not-renew-military-211552011.html",
+                "Yahoo Finance"
+            }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-16\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "16." }
+            " DEV Community, "
+            em { "About DEV" }
+            ". Official platform information. "
+            a { href: "https://dev.to/about", "DEV Community" }
+        }
+        p {
+            p {
+                class: "inline-html-block",
+                dangerous_inner_html: "<span id=\"ref-17\">",
+            }
+            p { class: "inline-html-block", dangerous_inner_html: "</span>" }
+            strong { "17." }
+            " Halpern, B., Frank, P. K. & Lee, J., "
+            em { "Exciting Community News: We're Partnering with Google AI!" }
+            ", DEV Community, June 3, 2025 (edited June 18, 2025). "
+            a { href: "https://dev.to/devteam/exciting-community-news-were-partnering-with-google-ai-55c4",
+                "DEV Community"
+            }
+        }
+    }
+}
 
-use crate::components::blog::code::CodeBlock;
 use dioxus::prelude::*;
+use crate::components::blog::code::CodeBlock;

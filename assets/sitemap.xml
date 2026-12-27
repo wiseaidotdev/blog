@@ -193,4 +193,12 @@
     <loc>https://wiseai.dev/blogs/lmm-is-a-perfect-ai</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://wiseai.dev/blogs/i-built-the-most-efficient-immutable-hashmap-that-outperforms-python-3-15-native-frozendict</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wiseai.dev/blogs/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
